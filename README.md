@@ -12,7 +12,7 @@ R16 can be shorted, in the real PCB
 encoder issue not yet fixed(planning to use SN74LVC2G17 ic for level shifting)
 TXD0/RXD0 header added
 
-Update 2
+## Update 2
 1. Not fixed, i am bit confused on how to modify the footprint
 2. I added 3 pin header in several places for ensuring maximum safety, J21 used to select whether 12v is feed to the Buck converter U4 or +5V which is selected from J22. J22 is a three pin header which can select 5v from usb or buck converter output.
 3. fixed this issue by the proposed solution in 2
