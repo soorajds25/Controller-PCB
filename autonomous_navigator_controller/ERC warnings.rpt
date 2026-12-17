@@ -1,0 +1,77 @@
+ERC report (2026-12-18T00:20:57, Encoding UTF8)
+Report includes: Warnings
+
+***** Sheet /
+[unconnected_wire_endpoint]: Unconnected wire endpoint
+    ; warning
+    @(-1900 mils, 6800 mils): Vertical Wire, length 50 mils
+[isolated_pin_label]: Label connected to only one pin
+    ; warning
+    @(-1400 mils, 7050 mils): Label 'SC0'
+[isolated_pin_label]: Label connected to only one pin
+    ; warning
+    @(-1400 mils, 7150 mils): Label 'SD0'
+[isolated_pin_label]: Label connected to only one pin
+    ; warning
+    @(-1400 mils, 7250 mils): Label 'SC1'
+[isolated_pin_label]: Label connected to only one pin
+    ; warning
+    @(-1400 mils, 7350 mils): Label 'SD1'
+[isolated_pin_label]: Label connected to only one pin
+    ; warning
+    @(-1400 mils, 7450 mils): Label 'SC2'
+[isolated_pin_label]: Label connected to only one pin
+    ; warning
+    @(-1400 mils, 7550 mils): Label 'SD2'
+[isolated_pin_label]: Label connected to only one pin
+    ; warning
+    @(-1400 mils, 7650 mils): Label 'SC3'
+[isolated_pin_label]: Label connected to only one pin
+    ; warning
+    @(-1400 mils, 7750 mils): Label 'SD3'
+[isolated_pin_label]: Label connected to only one pin
+    ; warning
+    @(-1400 mils, 7850 mils): Label 'SC4'
+[isolated_pin_label]: Label connected to only one pin
+    ; warning
+    @(-1400 mils, 7950 mils): Label 'SD4'
+[isolated_pin_label]: Label connected to only one pin
+    ; warning
+    @(-1400 mils, 8050 mils): Label 'SC5'
+[isolated_pin_label]: Label connected to only one pin
+    ; warning
+    @(-1400 mils, 8150 mils): Label 'SD5'
+[isolated_pin_label]: Label connected to only one pin
+    ; warning
+    @(-1400 mils, 8250 mils): Label 'SC6'
+[isolated_pin_label]: Label connected to only one pin
+    ; warning
+    @(-1400 mils, 8350 mils): Label 'SD6'
+[isolated_pin_label]: Label connected to only one pin
+    ; warning
+    @(-1400 mils, 8450 mils): Label 'SC7'
+[isolated_pin_label]: Label connected to only one pin
+    ; warning
+    @(-1400 mils, 8550 mils): Label 'SD7'
+[unconnected_wire_endpoint]: Unconnected wire endpoint
+    ; warning
+    @(3300 mils, 6050 mils): Horizontal Wire, length 50 mils
+[same_local_global_label]: Local and global labels have same name
+    ; warning
+    @(8900 mils, 4900 mils): Global Label 'SDA'
+    @(-2500 mils, 7150 mils): Label 'SDA'
+[same_local_global_label]: Local and global labels have same name
+    ; warning
+    @(8900 mils, 5050 mils): Global Label 'SCL'
+    @(-2500 mils, 7050 mils): Label 'SCL'
+[no_connect_dangling]: Unconnected "no connection" flag
+    ; warning
+    @(13950 mils, 850 mils): No Connect
+
+ ** ERC messages: 21  Errors 0  Warnings 21
+
+ ** Ignored checks:
+    - Global label only appears once in the schematic
+    - Four connection points are joined together
+    - SPICE model issue
+    - Assigned footprint doesn't match footprint filters
