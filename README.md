@@ -11,3 +11,20 @@ CAN bus jumper added,
 R16 can be shorted, in the real PCB
 encoder issue not yet fixed(planning to use SN74LVC2G17 ic for level shifting)
 TXD0/RXD0 header added
+
+Update 2
+1. Not fixed, i am bit confused on how to modify the footprint
+2. I added 3 pin header in several places for ensuring maximum safety, J21 used to select whether 12v is feed to the Buck converter U4 or +5V which is selected from J22. J22 is a three pin header which can select 5v from usb or buck converter output.
+3. fixed this issue by the proposed solution in 2
+4. Added two jumpers for servo so it can be removed when testing the board and not accidentally draw too much current.
+5. I am confused here as well several buttons are available online and each has different footprint, most of them i need to custom design, hence needed to fix one button.
+6. i2c mux not used yet, just kept there.
+7. done
+8. done
+9. done
+10. done
+11. resistor values can always be calculated and figured out later, anyway as of now this power mux is very likely not going to be used, since the TPS2121 is difficult to get in INDIA.
+12. it is fine
+13. noted
+14. still pending to fix
+15. fixed
