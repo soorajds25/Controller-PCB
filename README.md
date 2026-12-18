@@ -31,3 +31,6 @@ TXD0/RXD0 header added
 
 ## Update 3
 no notes
+
+## Update 4
+final schematic
