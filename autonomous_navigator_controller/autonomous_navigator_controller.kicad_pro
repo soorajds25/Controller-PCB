@@ -240,7 +240,7 @@
       "internal_id": "",
       "mfg": "",
       "mpn": "",
-      "sch_revision": ""
+      "sch_revision": "1.0"
     },
     "layer_pairs": [],
     "layer_presets": [],
@@ -661,7 +661,7 @@
         "uuid": "7816f247-21d3-458a-8b6a-f46c4d3e1ef7"
       }
     ],
-    "used_designators": "U1-12,J1-26,CIN1-2,SW1-8,L1-2,D1-4,#PWR1-95,C1-18,COUT1-2,#FLG1-9,R1-45,Q1-2,F1-2,JP1-6,CBUS1",
+    "used_designators": "U1-13,J1-26,CIN1-2,SW1-8,L1-2,D1-9,#PWR1-105,C1-19,COUT1-2,#FLG1-9,R1-48,Q1-2,F1-2,JP1-6,CBUS1",
     "variants": []
   },
   "sheets": [
