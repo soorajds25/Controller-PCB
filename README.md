@@ -28,3 +28,6 @@ TXD0/RXD0 header added
 13. noted
 14. still pending to fix
 15. fixed
+
+## Update 3
+no notes
