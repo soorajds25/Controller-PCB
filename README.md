@@ -34,3 +34,6 @@ no notes
 
 ## Update 4
 final schematic
+
+## Update 5
+Added status LEDs
