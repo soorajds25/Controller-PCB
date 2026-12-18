@@ -37,3 +37,6 @@ final schematic
 
 ## Update 5
 Added status LEDs
+
+## Update 6
+Added Test Points and marked some components as Do Not Place(DNP)
