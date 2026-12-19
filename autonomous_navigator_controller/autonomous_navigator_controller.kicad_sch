@@ -11622,6 +11622,16 @@
 	)
 	(wire
 		(pts
+			(xy 213.36 170.18) (xy 214.63 170.18)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4ae89f42-db5b-474f-9620-e6264916bb81")
+	)
+	(wire
+		(pts
 			(xy 129.54 53.34) (xy 132.08 53.34)
 		)
 		(stroke
@@ -12479,16 +12489,6 @@
 			(type default)
 		)
 		(uuid "8298f077-1c9f-4edb-8dd4-f7839c12e06c")
-	)
-	(wire
-		(pts
-			(xy 213.36 170.18) (xy 214.63 170.18)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "8322510b-f71d-48d0-a1c9-a6688502b505")
 	)
 	(wire
 		(pts
@@ -19258,96 +19258,6 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:LED")
-		(at 184.15 170.18 180)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "0dbb0451-141c-40f0-a272-044293459835")
-		(property "Reference" "D5"
-			(at 183.896 167.386 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "RED LED"
-			(at 183.642 173.99 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "LED_SMD:LED_1210_3225Metric_Pad1.42x2.65mm_HandSolder"
-			(at 184.15 170.18 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 184.15 170.18 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Light emitting diode"
-			(at 184.15 170.18 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Sim.Pins" "1=K 2=A"
-			(at 184.15 170.18 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "1dcf6ccc-76fa-4b12-b46d-acfc87756951")
-		)
-		(pin "2"
-			(uuid "9bc7fc13-4529-4013-8210-ad59a9e92ad2")
-		)
-		(instances
-			(project "autonomous_navigator_controller"
-				(path "/7816f247-21d3-458a-8b6a-f46c4d3e1ef7"
-					(reference "D5")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "power:+5V")
 		(at 90.17 177.8 0)
 		(unit 1)
@@ -21835,7 +21745,7 @@
 			)
 		)
 		(property "Value" "+3V3"
-			(at 179.578 168.91 0)
+			(at 178.562 169.164 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -22279,85 +22189,6 @@
 			(project "autonomous_navigator_controller"
 				(path "/7816f247-21d3-458a-8b6a-f46c4d3e1ef7"
 					(reference "#FLG01")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:R")
-		(at 189.23 173.99 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "3b49cb35-e0c7-4bcb-85f2-63d11c5cf6ee")
-		(property "Reference" "R46"
-			(at 189.23 173.99 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "330"
-			(at 191.262 173.99 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder"
-			(at 187.452 173.99 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 189.23 173.99 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Resistor"
-			(at 189.23 173.99 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "cde2cb2d-184b-4a4e-b22d-cc49d0e58237")
-		)
-		(pin "2"
-			(uuid "c824873e-356a-4703-88ec-9cd15a5541e0")
-		)
-		(instances
-			(project "autonomous_navigator_controller"
-				(path "/7816f247-21d3-458a-8b6a-f46c4d3e1ef7"
-					(reference "R46")
 					(unit 1)
 				)
 			)
@@ -25020,7 +24851,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "TestPoint:TestPoint_Pad_D1.0mm"
 			(at 156.21 26.67 0)
 			(hide yes)
 			(show_name no)
@@ -27247,6 +27078,96 @@
 		)
 	)
 	(symbol
+		(lib_id "Device:LED")
+		(at 214.63 173.99 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "7d3186ff-5570-49da-b785-8954adec93fe")
+		(property "Reference" "D8"
+			(at 217.424 173.736 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "BLUE LED"
+			(at 219.456 171.704 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "LED_SMD:LED_1210_3225Metric_Pad1.42x2.65mm_HandSolder"
+			(at 214.63 173.99 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 214.63 173.99 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Light emitting diode"
+			(at 214.63 173.99 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Pins" "1=K 2=A"
+			(at 214.63 173.99 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "0ee9b564-1c06-4af9-8255-905df55ac7ca")
+		)
+		(pin "2"
+			(uuid "938bbc61-8e71-41ad-9ae8-cd2021b0e560")
+		)
+		(instances
+			(project "autonomous_navigator_controller"
+				(path "/7816f247-21d3-458a-8b6a-f46c4d3e1ef7"
+					(reference "D8")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "power:+3V3")
 		(at 240.03 73.66 0)
 		(unit 1)
@@ -28751,7 +28672,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Button_Switch_THT:SW_PUSH_6mm_H5mm"
+		(property "Footprint" "Button_Switch_SMD:SW_SPST_CK_RS282G05A3"
 			(at 19.05 95.25 0)
 			(hide yes)
 			(show_name no)
@@ -28831,7 +28752,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Button_Switch_THT:SW_PUSH_6mm_H5mm"
+		(property "Footprint" "Button_Switch_SMD:SW_SPST_CK_RS282G05A3"
 			(at 44.45 96.52 0)
 			(hide yes)
 			(show_name no)
@@ -29947,85 +29868,6 @@
 			(project "autonomous_navigator_controller"
 				(path "/7816f247-21d3-458a-8b6a-f46c4d3e1ef7"
 					(reference "#PWR095")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:R")
-		(at 214.63 173.99 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "9b31460c-1f54-43a3-a8db-c8e03a8ee777")
-		(property "Reference" "R47"
-			(at 214.63 173.99 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "100"
-			(at 216.662 173.99 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder"
-			(at 212.852 173.99 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 214.63 173.99 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Resistor"
-			(at 214.63 173.99 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "a1968266-e28b-47d5-b4ec-65292b2fcbb1")
-		)
-		(pin "2"
-			(uuid "83684553-cb1b-46b1-9d57-956972ee6f2c")
-		)
-		(instances
-			(project "autonomous_navigator_controller"
-				(path "/7816f247-21d3-458a-8b6a-f46c4d3e1ef7"
-					(reference "R47")
 					(unit 1)
 				)
 			)
@@ -32206,6 +32048,96 @@
 		)
 	)
 	(symbol
+		(lib_id "Device:LED")
+		(at 189.23 173.99 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "b80c691f-926e-4ce3-98c2-ff98e017df0a")
+		(property "Reference" "D5"
+			(at 192.024 173.736 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "RED LED"
+			(at 183.896 174.498 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "LED_SMD:LED_1210_3225Metric_Pad1.42x2.65mm_HandSolder"
+			(at 189.23 173.99 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 189.23 173.99 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Light emitting diode"
+			(at 189.23 173.99 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Pins" "1=K 2=A"
+			(at 189.23 173.99 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "83183888-b4ab-411e-b6ce-8a555c4f20cf")
+		)
+		(pin "2"
+			(uuid "3dff12c9-4c55-49eb-8edd-831ead498752")
+		)
+		(instances
+			(project "autonomous_navigator_controller"
+				(path "/7816f247-21d3-458a-8b6a-f46c4d3e1ef7"
+					(reference "D5")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Device:C")
 		(at 152.4 95.25 90)
 		(unit 1)
@@ -34197,7 +34129,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "TestPoint:TestPoint_Pad_D1.0mm"
 			(at 50.8 123.19 0)
 			(hide yes)
 			(show_name no)
@@ -34493,8 +34425,8 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:LED")
-		(at 209.55 170.18 180)
+		(lib_id "Device:R")
+		(at 209.55 170.18 270)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -34502,9 +34434,9 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(uuid "d4cd7973-bb39-42e3-aa13-93b5e7efbd27")
-		(property "Reference" "D8"
-			(at 209.296 167.386 0)
+		(uuid "d6b02557-1991-44a0-8378-7d5bab936779")
+		(property "Reference" "R47"
+			(at 209.55 170.18 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -34513,8 +34445,8 @@
 				)
 			)
 		)
-		(property "Value" "BLUE LED"
-			(at 208.534 174.498 0)
+		(property "Value" "100"
+			(at 209.55 172.212 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -34523,8 +34455,8 @@
 				)
 			)
 		)
-		(property "Footprint" "LED_SMD:LED_1210_3225Metric_Pad1.42x2.65mm_HandSolder"
-			(at 209.55 170.18 0)
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder"
+			(at 209.55 168.402 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -34545,18 +34477,7 @@
 				)
 			)
 		)
-		(property "Description" "Light emitting diode"
-			(at 209.55 170.18 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Sim.Pins" "1=K 2=A"
+		(property "Description" "Resistor"
 			(at 209.55 170.18 0)
 			(hide yes)
 			(show_name no)
@@ -34568,15 +34489,15 @@
 			)
 		)
 		(pin "1"
-			(uuid "b1e28e5e-765f-49a3-bcb5-e5f2574bea39")
+			(uuid "9879136a-4d01-4ea8-9e86-ce6274ee3053")
 		)
 		(pin "2"
-			(uuid "09875351-6228-4cac-b5e0-0bedd81dfc48")
+			(uuid "b92bff52-86a8-4248-b3f8-4529538a1ca3")
 		)
 		(instances
 			(project "autonomous_navigator_controller"
 				(path "/7816f247-21d3-458a-8b6a-f46c4d3e1ef7"
-					(reference "D8")
+					(reference "R47")
 					(unit 1)
 				)
 			)
@@ -34713,7 +34634,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "TestPoint:TestPoint_Pad_D1.0mm"
 			(at 64.77 54.61 0)
 			(hide yes)
 			(show_name no)
@@ -35765,7 +35686,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "TestPoint:TestPoint_Pad_D1.0mm"
 			(at 66.04 137.16 0)
 			(hide yes)
 			(show_name no)
@@ -36017,7 +35938,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "TestPoint:TestPoint_Pad_D1.0mm"
 			(at 36.83 82.55 0)
 			(hide yes)
 			(show_name no)
@@ -36234,6 +36155,85 @@
 		)
 	)
 	(symbol
+		(lib_id "Device:R")
+		(at 184.15 170.18 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "f134e3c8-b319-4829-a45c-032771fc347a")
+		(property "Reference" "R46"
+			(at 184.15 170.18 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "330"
+			(at 184.15 168.148 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder"
+			(at 184.15 171.958 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 184.15 170.18 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Resistor"
+			(at 184.15 170.18 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "c3a1fe53-e6b3-4216-b951-02d908b26202")
+		)
+		(pin "2"
+			(uuid "2f217047-9d23-4642-8d77-a825e17e7336")
+		)
+		(instances
+			(project "autonomous_navigator_controller"
+				(path "/7816f247-21d3-458a-8b6a-f46c4d3e1ef7"
+					(reference "R46")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Diode:1N4148")
 		(at 157.48 173.99 180)
 		(unit 1)
@@ -36264,7 +36264,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Diode_THT:D_DO-35_SOD27_P7.62mm_Horizontal"
+		(property "Footprint" "Diode_SMD:D_0805_2012Metric_Pad1.15x1.40mm_HandSolder"
 			(at 157.48 173.99 0)
 			(hide yes)
 			(show_name no)
@@ -36368,7 +36368,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "TestPoint:TestPoint_Pad_D1.0mm"
 			(at 64.77 142.24 0)
 			(hide yes)
 			(show_name no)
@@ -36929,7 +36929,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "TestPoint:TestPoint_Pad_D1.0mm"
 			(at 257.81 34.29 0)
 			(hide yes)
 			(show_name no)
@@ -37186,7 +37186,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "TestPoint:TestPoint_Pad_D1.0mm"
 			(at 265.43 45.72 0)
 			(hide yes)
 			(show_name no)
@@ -37576,7 +37576,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "TestPoint:TestPoint_Pad_D1.0mm"
 			(at 256.54 19.05 0)
 			(hide yes)
 			(show_name no)
@@ -37976,7 +37976,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "TestPoint:TestPoint_Pad_D1.0mm"
 			(at 275.59 45.72 0)
 			(hide yes)
 			(show_name no)
