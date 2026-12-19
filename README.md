@@ -40,3 +40,7 @@ Added status LEDs
 
 ## Update 6
 Added Test Points and marked some components as Do Not Place(DNP)
+
+## Update 7
+Footprint added for testpoints
+PCB layout started
