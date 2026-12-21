@@ -18833,7 +18833,7 @@
 		(in_bom yes)
 		(on_board yes)
 		(in_pos_files yes)
-		(dnp no)
+		(dnp yes)
 		(uuid "0bbd0a20-ba2c-460c-be97-ecdd24d88204")
 		(property "Reference" "R31"
 			(at 161.036 67.31 90)
@@ -21490,7 +21490,7 @@
 		(in_bom yes)
 		(on_board yes)
 		(in_pos_files yes)
-		(dnp no)
+		(dnp yes)
 		(uuid "29045a53-b348-4eac-879e-f0eaac69aa70")
 		(property "Reference" "R32"
 			(at 165.1 65.278 90)
@@ -23479,7 +23479,7 @@
 		(in_bom yes)
 		(on_board yes)
 		(in_pos_files yes)
-		(dnp no)
+		(dnp yes)
 		(uuid "4ecc2eca-113f-41d3-b0f0-7a218fd814f0")
 		(property "Reference" "R29"
 			(at 153.67 66.802 90)
@@ -24244,7 +24244,7 @@
 		(in_bom yes)
 		(on_board yes)
 		(in_pos_files yes)
-		(dnp no)
+		(dnp yes)
 		(uuid "518edbb5-35e6-4856-97f1-035d5aa43226")
 		(property "Reference" "R28"
 			(at 157.48 54.864 90)
@@ -27601,7 +27601,7 @@
 		(in_bom yes)
 		(on_board yes)
 		(in_pos_files yes)
-		(dnp no)
+		(dnp yes)
 		(uuid "8143cdcb-211e-4bc7-826e-1416d7992ebd")
 		(property "Reference" "R27"
 			(at 154.94 50.292 90)
@@ -27682,7 +27682,7 @@
 		(in_bom yes)
 		(on_board yes)
 		(in_pos_files yes)
-		(dnp no)
+		(dnp yes)
 		(uuid "819ef456-3200-4aca-a65f-d148d44ee26a")
 		(property "Reference" "R30"
 			(at 156.21 71.374 90)
@@ -30272,7 +30272,7 @@
 		(in_bom yes)
 		(on_board yes)
 		(in_pos_files yes)
-		(dnp no)
+		(dnp yes)
 		(uuid "a1c487f4-97cc-4fb6-aa1b-65640729dcbc")
 		(property "Reference" "R25"
 			(at 166.37 48.768 90)
@@ -31897,7 +31897,7 @@
 		(in_bom yes)
 		(on_board yes)
 		(in_pos_files yes)
-		(dnp no)
+		(dnp yes)
 		(uuid "b7407ac3-0365-4a5e-8dcb-59e97e32c4b1")
 		(property "Reference" "C14"
 			(at 160.528 79.756 0)
@@ -33380,7 +33380,7 @@
 		(in_bom yes)
 		(on_board yes)
 		(in_pos_files yes)
-		(dnp no)
+		(dnp yes)
 		(uuid "c5bc3611-1f2e-4d97-a92d-11ea98495b55")
 		(property "Reference" "R26"
 			(at 162.306 50.8 90)
@@ -33459,7 +33459,7 @@
 		(in_bom yes)
 		(on_board yes)
 		(in_pos_files yes)
-		(dnp no)
+		(dnp yes)
 		(uuid "c6d472cb-343a-4a1a-bd10-c32b6ddf4f26")
 		(property "Reference" "R22"
 			(at 170.18 80.518 90)
