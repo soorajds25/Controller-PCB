@@ -47,4 +47,4 @@ PCB layout started
 
 ## Update 8
 Layout completed
-Board dimension - 100x65mm
+Board dimension - 100x62mm
