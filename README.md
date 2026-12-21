@@ -48,3 +48,6 @@ PCB layout started
 ## Update 8
 Layout completed
 Board dimension - 100x62mm
+
+## Update 9
+Only some issues are fixed, rest will fix on the way. CAN connector is fine in its current place, Silkscreen will be fixed once routing completed, TPS2121 is for experimentation hence not removing it, But the resistors which are needed for it is also marked as DNP now.
