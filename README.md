@@ -44,3 +44,7 @@ Added Test Points and marked some components as Do Not Place(DNP)
 ## Update 7
 Footprint added for testpoints
 PCB layout started
+
+## Update 8
+Layout completed
+Board dimension - 100x65mm
