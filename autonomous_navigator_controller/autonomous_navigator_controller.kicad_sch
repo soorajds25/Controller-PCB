@@ -9869,6 +9869,12 @@
 		(uuid "6acdc0bd-e62a-423e-be9a-31369130fcdd")
 	)
 	(junction
+		(at 45.72 142.24)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "6cb7efbd-7fe5-4dfa-aac6-b51a39c6c6fd")
+	)
+	(junction
 		(at 148.59 124.46)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -11472,6 +11478,16 @@
 	)
 	(wire
 		(pts
+			(xy 44.45 137.16) (xy 46.99 137.16)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4381282c-a812-459a-8a3d-daf0a2186c61")
+	)
+	(wire
+		(pts
 			(xy 151.13 71.12) (xy 152.4 71.12)
 		)
 		(stroke
@@ -12012,7 +12028,7 @@
 	)
 	(wire
 		(pts
-			(xy 44.45 142.24) (xy 48.26 142.24)
+			(xy 44.45 142.24) (xy 45.72 142.24)
 		)
 		(stroke
 			(width 0)
@@ -14062,16 +14078,6 @@
 	)
 	(wire
 		(pts
-			(xy 46.99 137.16) (xy 44.45 137.16)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "d5993894-8385-46b1-a334-c340a0d4acba")
-	)
-	(wire
-		(pts
 			(xy 60.96 118.11) (xy 52.07 118.11)
 		)
 		(stroke
@@ -14502,6 +14508,16 @@
 	)
 	(wire
 		(pts
+			(xy 45.72 144.78) (xy 45.72 142.24)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e9f5919d-4d0a-44ab-9171-dc4b05c6cd86")
+	)
+	(wire
+		(pts
 			(xy 166.37 43.18) (xy 154.94 43.18)
 		)
 		(stroke
@@ -14709,6 +14725,16 @@
 			(type default)
 		)
 		(uuid "f1a204a9-42a8-4414-a059-4b594a94c782")
+	)
+	(wire
+		(pts
+			(xy 45.72 142.24) (xy 48.26 142.24)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f2692099-d19e-479a-8345-94ed39cbd296")
 	)
 	(wire
 		(pts
@@ -15070,6 +15096,16 @@
 		)
 		(uuid "260fdaba-17ca-41de-aa14-e8745de577d1")
 	)
+	(label "CAN+"
+		(at 194.31 106.68 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "2e3376f6-3d92-46a8-a4d4-560cc60fabf5")
+	)
 	(label "SD4"
 		(at -35.56 201.93 0)
 		(effects
@@ -15140,6 +15176,26 @@
 		)
 		(uuid "7bfa8138-c30a-46f6-b6ec-d62bf1b1cdb5")
 	)
+	(label "USB+"
+		(at 45.72 144.78 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "99b9009a-deae-44d2-b8f3-0dec001d28bc")
+	)
+	(label "USB-"
+		(at 45.72 137.16 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "a50d62b9-32d2-4a11-ba66-c8250f7d816b")
+	)
 	(label "SC2"
 		(at -35.56 189.23 0)
 		(effects
@@ -15149,6 +15205,16 @@
 			(justify left bottom)
 		)
 		(uuid "c523f48b-4832-41c4-a60a-28de5cb34d63")
+	)
+	(label "CAN-"
+		(at 200.66 111.76 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "c7311f2c-349b-4bfa-a42b-a22bcd80acea")
 	)
 	(label "SD3"
 		(at -35.56 196.85 0)
