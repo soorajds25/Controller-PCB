@@ -1,0 +1,16 @@
+(version 1)
+
+(rule "Lion - Via to Track Clearance"
+    (condition "A.Type == 'Via' && B.Type == 'Track'")
+    (constraint clearance (min 0.305mm))
+)
+
+(rule "Lion - Track to Via Clearance"
+    (condition "A.Type == 'Track' && B.Type == 'Via'")
+    (constraint clearance (min 0.305mm))
+)
+
+(rule "Lion - Via to Via Clearance"
+    (condition "A.Type == 'Via' && B.Type == 'Via'")
+    (constraint clearance (min 0.305mm))
+)

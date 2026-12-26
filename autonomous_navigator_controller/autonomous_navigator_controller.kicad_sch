@@ -23759,6 +23759,17 @@
 				)
 			)
 		)
+		(property "Purchase Link" "https://evelta.com/type-c16pin-usb-3-1-type-c-16p-female-connector/"
+			(at 29.21 138.43 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "B8"
 			(uuid "3a55d330-10ce-40cd-a0f1-03bd6d98d993")
 		)
@@ -29696,7 +29707,7 @@
 		(in_bom yes)
 		(on_board yes)
 		(in_pos_files yes)
-		(dnp yes)
+		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "99b2569e-faab-4f3a-9caf-7cc68753414d")
 		(property "Reference" "C9"
@@ -36058,7 +36069,7 @@
 		(in_bom yes)
 		(on_board yes)
 		(in_pos_files yes)
-		(dnp yes)
+		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "eec3a65e-0774-4dc7-b468-6018d5050af6")
 		(property "Reference" "C8"
