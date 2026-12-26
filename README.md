@@ -54,3 +54,6 @@ Only some issues are fixed, rest will fix on the way. CAN connector is fine in i
 
 ## Update 10
 Routed almost every connection, now only the ground plane and testpoints are remaining
+
+## Update 11
+Routing complete, only need to edit silkscreens.
