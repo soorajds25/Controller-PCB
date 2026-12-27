@@ -1,0 +1,910 @@
+** Drc report for autonomous_navigator_controller.kicad_pcb **
+** Created on 2026-12-27T22:06:44 **
+** Report includes: Warnings **
+
+** Found 268 DRC violations **
+[silk_edge_clearance]: Silkscreen clipped by board edge (board setup constraints silk clearance 0.1524 mm; actual 0.0000 mm)
+    Rule: board setup constraints silk; warning
+    @(91.5000 mm, 66.2500 mm): Segment on Edge.Cuts
+    @(148.4000 mm, 66.6150 mm): Polygon of U1 on F.Silkscreen
+[silk_edge_clearance]: Silkscreen clipped by board edge (board setup constraints silk clearance 0.1524 mm; actual 0.0000 mm)
+    Rule: board setup constraints silk; warning
+    @(91.5000 mm, 66.2500 mm): Segment on Edge.Cuts
+    @(123.6500 mm, 66.5250 mm): Segment of J11 on F.Silkscreen
+[silk_edge_clearance]: Silkscreen clipped by board edge (board setup constraints silk clearance 0.1524 mm; actual 0.0000 mm)
+    Rule: board setup constraints silk; warning
+    @(91.5000 mm, 66.2500 mm): Segment on Edge.Cuts
+    @(132.8100 mm, 64.8200 mm): Segment of J11 on F.Silkscreen
+[lib_footprint_mismatch]: Footprint 'ESP32-S3-WROOM-1' does not match copy in library 'RF_Module'
+    Local override; warning
+    @(157.6000 mm, 72.6400 mm): Footprint U1
+[text_thickness]: Text thickness out of range (board setup constraints silk text thickness min thickness 0.1524 mm; actual 0.1500 mm)
+    Rule: board setup constraints silk text thickness; warning
+    @(145.8000 mm, 87.8500 mm): Reference field of R23
+[text_thickness]: Text thickness out of range (board setup constraints silk text thickness min thickness 0.1524 mm; actual 0.1500 mm)
+    Rule: board setup constraints silk text thickness; warning
+    @(148.6375 mm, 104.5800 mm): Reference field of C15
+[text_thickness]: Text thickness out of range (board setup constraints silk text thickness min thickness 0.1524 mm; actual 0.1500 mm)
+    Rule: board setup constraints silk text thickness; warning
+    @(147.8500 mm, 84.0400 mm): Reference field of U1
+[text_thickness]: Text thickness out of range (board setup constraints silk text thickness min thickness 0.1524 mm; actual 0.1500 mm)
+    Rule: board setup constraints silk text thickness; warning
+    @(136.5000 mm, 83.7600 mm): Reference field of J14
+[text_thickness]: Text thickness out of range (board setup constraints silk text thickness min thickness 0.1524 mm; actual 0.1500 mm)
+    Rule: board setup constraints silk text thickness; warning
+    @(148.4300 mm, 89.4625 mm): Reference field of C6
+[text_thickness]: Text thickness out of range (board setup constraints silk text thickness min thickness 0.1524 mm; actual 0.1500 mm)
+    Rule: board setup constraints silk text thickness; warning
+    @(158.2500 mm, 91.5000 mm): Reference field of D6
+[text_thickness]: Text thickness out of range (board setup constraints silk text thickness min thickness 0.1524 mm; actual 0.1500 mm)
+    Rule: board setup constraints silk text thickness; warning
+    @(154.2500 mm, 93.4000 mm): Footprint text of D6 (1)
+[text_thickness]: Text thickness out of range (board setup constraints silk text thickness min thickness 0.1524 mm; actual 0.1500 mm)
+    Rule: board setup constraints silk text thickness; warning
+    @(101.0500 mm, 85.2500 mm): Reference field of F1
+[text_thickness]: Text thickness out of range (board setup constraints silk text thickness min thickness 0.1524 mm; actual 0.1500 mm)
+    Rule: board setup constraints silk text thickness; warning
+    @(149.8500 mm, 106.1375 mm): Reference field of U10
+[text_thickness]: Text thickness out of range (board setup constraints silk text thickness min thickness 0.1524 mm; actual 0.1500 mm)
+    Rule: board setup constraints silk text thickness; warning
+    @(170.3000 mm, 113.0500 mm): Reference field of SW7
+[text_thickness]: Text thickness out of range (board setup constraints silk text thickness min thickness 0.1524 mm; actual 0.1500 mm)
+    Rule: board setup constraints silk text thickness; warning
+    @(172.1000 mm, 97.2500 mm): Reference field of J6
+[text_thickness]: Text thickness out of range (board setup constraints silk text thickness min thickness 0.1524 mm; actual 0.1500 mm)
+    Rule: board setup constraints silk text thickness; warning
+    @(160.5500 mm, 113.0500 mm): Reference field of SW6
+[text_thickness]: Text thickness out of range (board setup constraints silk text thickness min thickness 0.1524 mm; actual 0.1500 mm)
+    Rule: board setup constraints silk text thickness; warning
+    @(144.7500 mm, 69.2125 mm): Reference field of C4
+[text_thickness]: Text thickness out of range (board setup constraints silk text thickness min thickness 0.1524 mm; actual 0.1500 mm)
+    Rule: board setup constraints silk text thickness; warning
+    @(166.1000 mm, 97.2500 mm): Reference field of J5
+[text_thickness]: Text thickness out of range (board setup constraints silk text thickness min thickness 0.1524 mm; actual 0.1500 mm)
+    Rule: board setup constraints silk text thickness; warning
+    @(145.6000 mm, 123.5500 mm): Reference field of R11
+[text_thickness]: Text thickness out of range (board setup constraints silk text thickness min thickness 0.1524 mm; actual 0.1500 mm)
+    Rule: board setup constraints silk text thickness; warning
+    @(100.7000 mm, 109.0000 mm): Reference field of J19
+[text_thickness]: Text thickness out of range (board setup constraints silk text thickness min thickness 0.1524 mm; actual 0.1500 mm)
+    Rule: board setup constraints silk text thickness; warning
+    @(152.5000 mm, 123.5500 mm): Reference field of R14
+[text_thickness]: Text thickness out of range (board setup constraints silk text thickness min thickness 0.1524 mm; actual 0.1500 mm)
+    Rule: board setup constraints silk text thickness; warning
+    @(138.5700 mm, 69.2125 mm): Reference field of C11
+[text_thickness]: Text thickness out of range (board setup constraints silk text thickness min thickness 0.1524 mm; actual 0.1500 mm)
+    Rule: board setup constraints silk text thickness; warning
+    @(146.7500 mm, 69.2500 mm): Reference field of C5
+[text_thickness]: Text thickness out of range (board setup constraints silk text thickness min thickness 0.1524 mm; actual 0.1500 mm)
+    Rule: board setup constraints silk text thickness; warning
+    @(176.2500 mm, 83.2000 mm): Reference field of J12
+[text_thickness]: Text thickness out of range (board setup constraints silk text thickness min thickness 0.1524 mm; actual 0.1500 mm)
+    Rule: board setup constraints silk text thickness; warning
+    @(178.1000 mm, 97.2500 mm): Reference field of J7
+[text_thickness]: Text thickness out of range (board setup constraints silk text thickness min thickness 0.1524 mm; actual 0.1500 mm)
+    Rule: board setup constraints silk text thickness; warning
+    @(109.7000 mm, 119.0800 mm): Reference field of R19
+[text_thickness]: Text thickness out of range (board setup constraints silk text thickness min thickness 0.1524 mm; actual 0.1500 mm)
+    Rule: board setup constraints silk text thickness; warning
+    @(145.7500 mm, 79.6500 mm): Reference field of R18
+[text_thickness]: Text thickness out of range (board setup constraints silk text thickness min thickness 0.1524 mm; actual 0.1500 mm)
+    Rule: board setup constraints silk text thickness; warning
+    @(99.1000 mm, 71.2000 mm): Reference field of Q2
+[text_thickness]: Text thickness out of range (board setup constraints silk text thickness min thickness 0.1524 mm; actual 0.1500 mm)
+    Rule: board setup constraints silk text thickness; warning
+    @(103.8500 mm, 120.5000 mm): Reference field of COUT1
+[text_thickness]: Text thickness out of range (board setup constraints silk text thickness min thickness 0.1524 mm; actual 0.1500 mm)
+    Rule: board setup constraints silk text thickness; warning
+    @(162.3800 mm, 101.4875 mm): Reference field of D5
+[text_thickness]: Text thickness out of range (board setup constraints silk text thickness min thickness 0.1524 mm; actual 0.1500 mm)
+    Rule: board setup constraints silk text thickness; warning
+    @(106.1800 mm, 121.5000 mm): Reference field of C13
+[text_thickness]: Text thickness out of range (board setup constraints silk text thickness min thickness 0.1524 mm; actual 0.1500 mm)
+    Rule: board setup constraints silk text thickness; warning
+    @(153.4200 mm, 106.1375 mm): Reference field of C16
+[text_thickness]: Text thickness out of range (board setup constraints silk text thickness min thickness 0.1524 mm; actual 0.1500 mm)
+    Rule: board setup constraints silk text thickness; warning
+    @(108.7300 mm, 122.6200 mm): Reference field of JP4
+[text_thickness]: Text thickness out of range (board setup constraints silk text thickness min thickness 0.1524 mm; actual 0.1500 mm)
+    Rule: board setup constraints silk text thickness; warning
+    @(137.5000 mm, 101.2000 mm): Reference field of J16
+[text_thickness]: Text thickness out of range (board setup constraints silk text thickness min thickness 0.1524 mm; actual 0.1500 mm)
+    Rule: board setup constraints silk text thickness; warning
+    @(119.0000 mm, 76.3000 mm): Reference field of D2
+[text_thickness]: Text thickness out of range (board setup constraints silk text thickness min thickness 0.1524 mm; actual 0.1500 mm)
+    Rule: board setup constraints silk text thickness; warning
+    @(176.9500 mm, 75.1500 mm): Reference field of R37
+[text_thickness]: Text thickness out of range (board setup constraints silk text thickness min thickness 0.1524 mm; actual 0.1500 mm)
+    Rule: board setup constraints silk text thickness; warning
+    @(164.0000 mm, 98.3500 mm): Reference field of R46
+[text_thickness]: Text thickness out of range (board setup constraints silk text thickness min thickness 0.1524 mm; actual 0.1500 mm)
+    Rule: board setup constraints silk text thickness; warning
+    @(145.8500 mm, 78.9000 mm): Reference field of R24
+[text_thickness]: Text thickness out of range (board setup constraints silk text thickness min thickness 0.1524 mm; actual 0.1500 mm)
+    Rule: board setup constraints silk text thickness; warning
+    @(150.8000 mm, 113.0500 mm): Reference field of SW5
+[text_thickness]: Text thickness out of range (board setup constraints silk text thickness min thickness 0.1524 mm; actual 0.1500 mm)
+    Rule: board setup constraints silk text thickness; warning
+    @(152.5000 mm, 101.6500 mm): Reference field of R47
+[text_thickness]: Text thickness out of range (board setup constraints silk text thickness min thickness 0.1524 mm; actual 0.1500 mm)
+    Rule: board setup constraints silk text thickness; warning
+    @(103.6875 mm, 119.8000 mm): Reference field of D4
+[text_thickness]: Text thickness out of range (board setup constraints silk text thickness min thickness 0.1524 mm; actual 0.1500 mm)
+    Rule: board setup constraints silk text thickness; warning
+    @(140.8200 mm, 69.2500 mm): Reference field of C12
+[text_thickness]: Text thickness out of range (board setup constraints silk text thickness min thickness 0.1524 mm; actual 0.1500 mm)
+    Rule: board setup constraints silk text thickness; warning
+    @(145.8500 mm, 106.1375 mm): Reference field of U9
+[text_thickness]: Text thickness out of range (board setup constraints silk text thickness min thickness 0.1524 mm; actual 0.1500 mm)
+    Rule: board setup constraints silk text thickness; warning
+    @(98.0000 mm, 98.2500 mm): Reference field of D1
+[text_thickness]: Text thickness out of range (board setup constraints silk text thickness min thickness 0.1524 mm; actual 0.1500 mm)
+    Rule: board setup constraints silk text thickness; warning
+    @(116.2000 mm, 98.9000 mm): Reference field of C8
+[text_thickness]: Text thickness out of range (board setup constraints silk text thickness min thickness 0.1524 mm; actual 0.1500 mm)
+    Rule: board setup constraints silk text thickness; warning
+    @(145.7500 mm, 74.3500 mm): Reference field of R17
+[text_thickness]: Text thickness out of range (board setup constraints silk text thickness min thickness 0.1524 mm; actual 0.1500 mm)
+    Rule: board setup constraints silk text thickness; warning
+    @(165.7500 mm, 111.3000 mm): Reference field of R45
+[text_thickness]: Text thickness out of range (board setup constraints silk text thickness min thickness 0.1524 mm; actual 0.1500 mm)
+    Rule: board setup constraints silk text thickness; warning
+    @(125.3500 mm, 98.7750 mm): Reference field of C9
+[text_thickness]: Text thickness out of range (board setup constraints silk text thickness min thickness 0.1524 mm; actual 0.1500 mm)
+    Rule: board setup constraints silk text thickness; warning
+    @(97.3800 mm, 92.7500 mm): Reference field of J21
+[text_thickness]: Text thickness out of range (board setup constraints silk text thickness min thickness 0.1524 mm; actual 0.1500 mm)
+    Rule: board setup constraints silk text thickness; warning
+    @(140.2300 mm, 89.2800 mm): Reference field of JP5
+[text_thickness]: Text thickness out of range (board setup constraints silk text thickness min thickness 0.1524 mm; actual 0.1500 mm)
+    Rule: board setup constraints silk text thickness; warning
+    @(150.2500 mm, 123.5500 mm): Reference field of R13
+[text_thickness]: Text thickness out of range (board setup constraints silk text thickness min thickness 0.1524 mm; actual 0.1500 mm)
+    Rule: board setup constraints silk text thickness; warning
+    @(155.5500 mm, 106.1625 mm): Reference field of U11
+[text_thickness]: Text thickness out of range (board setup constraints silk text thickness min thickness 0.1524 mm; actual 0.1500 mm)
+    Rule: board setup constraints silk text thickness; warning
+    @(128.0000 mm, 112.0000 mm): Reference field of J26
+[text_thickness]: Text thickness out of range (board setup constraints silk text thickness min thickness 0.1524 mm; actual 0.1500 mm)
+    Rule: board setup constraints silk text thickness; warning
+    @(150.5000 mm, 97.8125 mm): Reference field of SW2
+[text_thickness]: Text thickness out of range (board setup constraints silk text thickness min thickness 0.1524 mm; actual 0.1500 mm)
+    Rule: board setup constraints silk text thickness; warning
+    @(137.5000 mm, 108.2000 mm): Reference field of J17
+[text_thickness]: Text thickness out of range (board setup constraints silk text thickness min thickness 0.1524 mm; actual 0.1500 mm)
+    Rule: board setup constraints silk text thickness; warning
+    @(96.6000 mm, 84.6000 mm): Reference field of J10
+[text_thickness]: Text thickness out of range (board setup constraints silk text thickness min thickness 0.1524 mm; actual 0.1500 mm)
+    Rule: board setup constraints silk text thickness; warning
+    @(147.7500 mm, 93.3500 mm): Reference field of R8
+[text_thickness]: Text thickness out of range (board setup constraints silk text thickness min thickness 0.1524 mm; actual 0.1500 mm)
+    Rule: board setup constraints silk text thickness; warning
+    @(168.6500 mm, 74.6500 mm): Reference field of R36
+[text_thickness]: Text thickness out of range (board setup constraints silk text thickness min thickness 0.1524 mm; actual 0.1500 mm)
+    Rule: board setup constraints silk text thickness; warning
+    @(164.0000 mm, 99.4000 mm): Reference field of R48
+[text_thickness]: Text thickness out of range (board setup constraints silk text thickness min thickness 0.1524 mm; actual 0.1500 mm)
+    Rule: board setup constraints silk text thickness; warning
+    @(104.7000 mm, 93.4250 mm): Reference field of CIN2
+[text_thickness]: Text thickness out of range (board setup constraints silk text thickness min thickness 0.1524 mm; actual 0.1500 mm)
+    Rule: board setup constraints silk text thickness; warning
+    @(113.3000 mm, 67.8000 mm): Reference field of C1
+[text_thickness]: Text thickness out of range (board setup constraints silk text thickness min thickness 0.1524 mm; actual 0.1500 mm)
+    Rule: board setup constraints silk text thickness; warning
+    @(147.7500 mm, 91.1000 mm): Reference field of R7
+[text_thickness]: Text thickness out of range (board setup constraints silk text thickness min thickness 0.1524 mm; actual 0.1500 mm)
+    Rule: board setup constraints silk text thickness; warning
+    @(154.6500 mm, 123.5500 mm): Reference field of R15
+[text_thickness]: Text thickness out of range (board setup constraints silk text thickness min thickness 0.1524 mm; actual 0.1500 mm)
+    Rule: board setup constraints silk text thickness; warning
+    @(137.5000 mm, 115.2000 mm): Reference field of J18
+[text_thickness]: Text thickness out of range (board setup constraints silk text thickness min thickness 0.1524 mm; actual 0.1500 mm)
+    Rule: board setup constraints silk text thickness; warning
+    @(163.2500 mm, 86.9000 mm): Reference field of SW3
+[text_thickness]: Text thickness out of range (board setup constraints silk text thickness min thickness 0.1524 mm; actual 0.1500 mm)
+    Rule: board setup constraints silk text thickness; warning
+    @(152.4750 mm, 93.8500 mm): Reference field of D9
+[text_thickness]: Text thickness out of range (board setup constraints silk text thickness min thickness 0.1524 mm; actual 0.1500 mm)
+    Rule: board setup constraints silk text thickness; warning
+    @(101.2000 mm, 77.2000 mm): Reference field of R6
+[text_thickness]: Text thickness out of range (board setup constraints silk text thickness min thickness 0.1524 mm; actual 0.1500 mm)
+    Rule: board setup constraints silk text thickness; warning
+    @(178.3000 mm, 74.6400 mm): Reference field of R35
+[text_thickness]: Text thickness out of range (board setup constraints silk text thickness min thickness 0.1524 mm; actual 0.1500 mm)
+    Rule: board setup constraints silk text thickness; warning
+    @(167.4000 mm, 106.0800 mm): Reference field of C18
+[text_thickness]: Text thickness out of range (board setup constraints silk text thickness min thickness 0.1524 mm; actual 0.1500 mm)
+    Rule: board setup constraints silk text thickness; warning
+    @(132.1800 mm, 76.2375 mm): Reference field of U7
+[text_thickness]: Text thickness out of range (board setup constraints silk text thickness min thickness 0.1524 mm; actual 0.1500 mm)
+    Rule: board setup constraints silk text thickness; warning
+    @(94.1500 mm, 98.5000 mm): Reference field of U4
+[text_thickness]: Text thickness out of range (board setup constraints silk text thickness min thickness 0.1524 mm; actual 0.1500 mm)
+    Rule: board setup constraints silk text thickness; warning
+    @(174.8500 mm, 109.0000 mm): Reference field of J8
+[text_thickness]: Text thickness out of range (board setup constraints silk text thickness min thickness 0.1524 mm; actual 0.1500 mm)
+    Rule: board setup constraints silk text thickness; warning
+    @(120.6700 mm, 115.4300 mm): Reference field of J20
+[text_thickness]: Text thickness out of range (board setup constraints silk text thickness min thickness 0.1524 mm; actual 0.1500 mm)
+    Rule: board setup constraints silk text thickness; warning
+    @(94.5000 mm, 116.2500 mm): Reference field of L2
+[text_thickness]: Text thickness out of range (board setup constraints silk text thickness min thickness 0.1524 mm; actual 0.1500 mm)
+    Rule: board setup constraints silk text thickness; warning
+    @(164.0000 mm, 93.8500 mm): Reference field of R3
+[text_thickness]: Text thickness out of range (board setup constraints silk text thickness min thickness 0.1524 mm; actual 0.1500 mm)
+    Rule: board setup constraints silk text thickness; warning
+    @(146.4000 mm, 89.4000 mm): Reference field of R2
+[text_thickness]: Text thickness out of range (board setup constraints silk text thickness min thickness 0.1524 mm; actual 0.1500 mm)
+    Rule: board setup constraints silk text thickness; warning
+    @(147.7500 mm, 95.6000 mm): Reference field of R9
+[text_thickness]: Text thickness out of range (board setup constraints silk text thickness min thickness 0.1524 mm; actual 0.1500 mm)
+    Rule: board setup constraints silk text thickness; warning
+    @(140.2300 mm, 93.0800 mm): Reference field of JP6
+[text_thickness]: Text thickness out of range (board setup constraints silk text thickness min thickness 0.1524 mm; actual 0.1500 mm)
+    Rule: board setup constraints silk text thickness; warning
+    @(170.3000 mm, 105.2500 mm): Reference field of SW8
+[text_thickness]: Text thickness out of range (board setup constraints silk text thickness min thickness 0.1524 mm; actual 0.1500 mm)
+    Rule: board setup constraints silk text thickness; warning
+    @(119.0000 mm, 68.3500 mm): Reference field of U3
+[text_thickness]: Text thickness out of range (board setup constraints silk text thickness min thickness 0.1524 mm; actual 0.1500 mm)
+    Rule: board setup constraints silk text thickness; warning
+    @(133.0000 mm, 75.4250 mm): Reference field of R4
+[text_thickness]: Text thickness out of range (board setup constraints silk text thickness min thickness 0.1524 mm; actual 0.1500 mm)
+    Rule: board setup constraints silk text thickness; warning
+    @(153.4500 mm, 111.3000 mm): Reference field of R40
+[text_thickness]: Text thickness out of range (board setup constraints silk text thickness min thickness 0.1524 mm; actual 0.1500 mm)
+    Rule: board setup constraints silk text thickness; warning
+    @(110.3000 mm, 73.4000 mm): Reference field of COUT2
+[text_thickness]: Text thickness out of range (board setup constraints silk text thickness min thickness 0.1524 mm; actual 0.1500 mm)
+    Rule: board setup constraints silk text thickness; warning
+    @(115.2000 mm, 109.0000 mm): Reference field of J25
+[text_thickness]: Text thickness out of range (board setup constraints silk text thickness min thickness 0.1524 mm; actual 0.1500 mm)
+    Rule: board setup constraints silk text thickness; warning
+    @(155.8500 mm, 111.1000 mm): Reference field of R41
+[text_thickness]: Text thickness out of range (board setup constraints silk text thickness min thickness 0.1524 mm; actual 0.1500 mm)
+    Rule: board setup constraints silk text thickness; warning
+    @(132.5200 mm, 122.6200 mm): Reference field of JP3
+[text_thickness]: Text thickness out of range (board setup constraints silk text thickness min thickness 0.1524 mm; actual 0.1500 mm)
+    Rule: board setup constraints silk text thickness; warning
+    @(174.2500 mm, 74.6500 mm): Reference field of R33
+[text_thickness]: Text thickness out of range (board setup constraints silk text thickness min thickness 0.1524 mm; actual 0.1500 mm)
+    Rule: board setup constraints silk text thickness; warning
+    @(134.3000 mm, 83.0500 mm): Reference field of J15
+[text_thickness]: Text thickness out of range (board setup constraints silk text thickness min thickness 0.1524 mm; actual 0.1500 mm)
+    Rule: board setup constraints silk text thickness; warning
+    @(144.5500 mm, 80.6200 mm): Reference field of R16
+[text_thickness]: Text thickness out of range (board setup constraints silk text thickness min thickness 0.1524 mm; actual 0.1500 mm)
+    Rule: board setup constraints silk text thickness; warning
+    @(163.3500 mm, 111.3000 mm): Reference field of R44
+[text_thickness]: Text thickness out of range (board setup constraints silk text thickness min thickness 0.1524 mm; actual 0.1500 mm)
+    Rule: board setup constraints silk text thickness; warning
+    @(158.4500 mm, 111.3000 mm): Reference field of R42
+[text_thickness]: Text thickness out of range (board setup constraints silk text thickness min thickness 0.1524 mm; actual 0.1500 mm)
+    Rule: board setup constraints silk text thickness; warning
+    @(133.3700 mm, 69.7125 mm): Reference field of F2
+[text_thickness]: Text thickness out of range (board setup constraints silk text thickness min thickness 0.1524 mm; actual 0.1500 mm)
+    Rule: board setup constraints silk text thickness; warning
+    @(137.5000 mm, 94.2000 mm): Reference field of J4
+[text_thickness]: Text thickness out of range (board setup constraints silk text thickness min thickness 0.1524 mm; actual 0.1500 mm)
+    Rule: board setup constraints silk text thickness; warning
+    @(109.7000 mm, 121.8300 mm): Reference field of R20
+[text_thickness]: Text thickness out of range (board setup constraints silk text thickness min thickness 0.1524 mm; actual 0.1500 mm)
+    Rule: board setup constraints silk text thickness; warning
+    @(96.2000 mm, 88.8000 mm): Reference field of D3
+[text_thickness]: Text thickness out of range (board setup constraints silk text thickness min thickness 0.1524 mm; actual 0.1500 mm)
+    Rule: board setup constraints silk text thickness; warning
+    @(167.8300 mm, 70.5000 mm): Reference field of J23
+[text_thickness]: Text thickness out of range (board setup constraints silk text thickness min thickness 0.1524 mm; actual 0.1500 mm)
+    Rule: board setup constraints silk text thickness; warning
+    @(109.6000 mm, 84.8000 mm): Reference field of CIN1
+[text_thickness]: Text thickness out of range (board setup constraints silk text thickness min thickness 0.1524 mm; actual 0.1500 mm)
+    Rule: board setup constraints silk text thickness; warning
+    @(144.4000 mm, 75.0000 mm): Reference field of U6
+[text_thickness]: Text thickness out of range (board setup constraints silk text thickness min thickness 0.1524 mm; actual 0.1500 mm)
+    Rule: board setup constraints silk text thickness; warning
+    @(160.9500 mm, 111.3000 mm): Reference field of R43
+[text_thickness]: Text thickness out of range (board setup constraints silk text thickness min thickness 0.1524 mm; actual 0.1500 mm)
+    Rule: board setup constraints silk text thickness; warning
+    @(164.0000 mm, 91.6000 mm): Reference field of R34
+[text_thickness]: Text thickness out of range (board setup constraints silk text thickness min thickness 0.1524 mm; actual 0.1500 mm)
+    Rule: board setup constraints silk text thickness; warning
+    @(129.1500 mm, 85.2000 mm): Reference field of L1
+[text_thickness]: Text thickness out of range (board setup constraints silk text thickness min thickness 0.1524 mm; actual 0.1500 mm)
+    Rule: board setup constraints silk text thickness; warning
+    @(152.4625 mm, 94.9300 mm): Reference field of C19
+[text_thickness]: Text thickness out of range (board setup constraints silk text thickness min thickness 0.1524 mm; actual 0.1500 mm)
+    Rule: board setup constraints silk text thickness; warning
+    @(176.7500 mm, 76.2000 mm): Reference field of J13
+[text_thickness]: Text thickness out of range (board setup constraints silk text thickness min thickness 0.1524 mm; actual 0.1500 mm)
+    Rule: board setup constraints silk text thickness; warning
+    @(135.0000 mm, 75.4000 mm): Reference field of R5
+[text_thickness]: Text thickness out of range (board setup constraints silk text thickness min thickness 0.1524 mm; actual 0.1500 mm)
+    Rule: board setup constraints silk text thickness; warning
+    @(132.8000 mm, 78.1000 mm): Reference field of J22
+[text_thickness]: Text thickness out of range (board setup constraints silk text thickness min thickness 0.1524 mm; actual 0.1500 mm)
+    Rule: board setup constraints silk text thickness; warning
+    @(129.7600 mm, 74.2050 mm): Reference field of J11
+[text_thickness]: Text thickness out of range (board setup constraints silk text thickness min thickness 0.1524 mm; actual 0.1500 mm)
+    Rule: board setup constraints silk text thickness; warning
+    @(146.4000 mm, 73.0000 mm): Reference field of R21
+[text_thickness]: Text thickness out of range (board setup constraints silk text thickness min thickness 0.1524 mm; actual 0.1500 mm)
+    Rule: board setup constraints silk text thickness; warning
+    @(159.0700 mm, 106.0250 mm): Reference field of C17
+[text_thickness]: Text thickness out of range (board setup constraints silk text thickness min thickness 0.1524 mm; actual 0.1500 mm)
+    Rule: board setup constraints silk text thickness; warning
+    @(147.7500 mm, 97.8500 mm): Reference field of R10
+[text_thickness]: Text thickness out of range (board setup constraints silk text thickness min thickness 0.1524 mm; actual 0.1500 mm)
+    Rule: board setup constraints silk text thickness; warning
+    @(163.2000 mm, 106.2625 mm): Reference field of U12
+[text_thickness]: Text thickness out of range (board setup constraints silk text thickness min thickness 0.1524 mm; actual 0.1500 mm)
+    Rule: board setup constraints silk text thickness; warning
+    @(150.9500 mm, 111.3000 mm): Reference field of R39
+[text_thickness]: Text thickness out of range (board setup constraints silk text thickness min thickness 0.1524 mm; actual 0.1500 mm)
+    Rule: board setup constraints silk text thickness; warning
+    @(96.3200 mm, 92.7500 mm): Reference field of C2
+[text_thickness]: Text thickness out of range (board setup constraints silk text thickness min thickness 0.1524 mm; actual 0.1500 mm)
+    Rule: board setup constraints silk text thickness; warning
+    @(148.5500 mm, 111.3000 mm): Reference field of R38
+[text_thickness]: Text thickness out of range (board setup constraints silk text thickness min thickness 0.1524 mm; actual 0.1500 mm)
+    Rule: board setup constraints silk text thickness; warning
+    @(122.3700 mm, 76.1000 mm): Reference field of CBUS1
+[text_thickness]: Text thickness out of range (board setup constraints silk text thickness min thickness 0.1524 mm; actual 0.1500 mm)
+    Rule: board setup constraints silk text thickness; warning
+    @(158.5300 mm, 100.7500 mm): Reference field of D8
+[text_thickness]: Text thickness out of range (board setup constraints silk text thickness min thickness 0.1524 mm; actual 0.1500 mm)
+    Rule: board setup constraints silk text thickness; warning
+    @(159.3500 mm, 124.3300 mm): Reference field of C10
+[text_thickness]: Text thickness out of range (board setup constraints silk text thickness min thickness 0.1524 mm; actual 0.1500 mm)
+    Rule: board setup constraints silk text thickness; warning
+    @(147.9000 mm, 123.5500 mm): Reference field of R12
+[text_thickness]: Text thickness out of range (board setup constraints silk text thickness min thickness 0.1524 mm; actual 0.1500 mm)
+    Rule: board setup constraints silk text thickness; warning
+    @(107.9500 mm, 109.0000 mm): Reference field of J24
+[text_thickness]: Text thickness out of range (board setup constraints silk text thickness min thickness 0.1524 mm; actual 0.1500 mm)
+    Rule: board setup constraints silk text thickness; warning
+    @(123.6500 mm, 77.7480 mm): Reference field of TP7
+[text_thickness]: Text thickness out of range (board setup constraints silk text thickness min thickness 0.1524 mm; actual 0.1500 mm)
+    Rule: board setup constraints silk text thickness; warning
+    @(93.7500 mm, 95.7520 mm): Reference field of TP6
+[text_thickness]: Text thickness out of range (board setup constraints silk text thickness min thickness 0.1524 mm; actual 0.1500 mm)
+    Rule: board setup constraints silk text thickness; warning
+    @(100.9000 mm, 100.2520 mm): Reference field of TP4
+[text_thickness]: Text thickness out of range (board setup constraints silk text thickness min thickness 0.1524 mm; actual 0.1500 mm)
+    Rule: board setup constraints silk text thickness; warning
+    @(114.9750 mm, 77.7480 mm): Reference field of TP1
+[text_thickness]: Text thickness out of range (board setup constraints silk text thickness min thickness 0.1524 mm; actual 0.1500 mm)
+    Rule: board setup constraints silk text thickness; warning
+    @(119.5000 mm, 77.7480 mm): Reference field of TP8
+[text_thickness]: Text thickness out of range (board setup constraints silk text thickness min thickness 0.1524 mm; actual 0.1500 mm)
+    Rule: board setup constraints silk text thickness; warning
+    @(174.9500 mm, 71.9020 mm): Reference field of TP10
+[text_thickness]: Text thickness out of range (board setup constraints silk text thickness min thickness 0.1524 mm; actual 0.1500 mm)
+    Rule: board setup constraints silk text thickness; warning
+    @(96.0000 mm, 100.2020 mm): Reference field of TP3
+[text_thickness]: Text thickness out of range (board setup constraints silk text thickness min thickness 0.1524 mm; actual 0.1500 mm)
+    Rule: board setup constraints silk text thickness; warning
+    @(102.8500 mm, 95.7020 mm): Reference field of TP5
+[text_thickness]: Text thickness out of range (board setup constraints silk text thickness min thickness 0.1524 mm; actual 0.1500 mm)
+    Rule: board setup constraints silk text thickness; warning
+    @(166.7500 mm, 68.4020 mm): Reference field of TP9
+[text_thickness]: Text thickness out of range (board setup constraints silk text thickness min thickness 0.1524 mm; actual 0.1500 mm)
+    Rule: board setup constraints silk text thickness; warning
+    @(98.2000 mm, 95.7020 mm): Reference field of TP2
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(145.8000 mm, 87.8500 mm): Reference field of R23
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(148.6375 mm, 104.5800 mm): Reference field of C15
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(147.8500 mm, 84.0400 mm): Reference field of U1
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(148.4300 mm, 89.4625 mm): Reference field of C6
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(154.2500 mm, 93.4000 mm): Footprint text of D6 (1)
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(149.8500 mm, 106.1375 mm): Reference field of U10
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(160.5500 mm, 113.0500 mm): Reference field of SW6
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(100.7000 mm, 109.0000 mm): Reference field of J19
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(152.5000 mm, 123.5500 mm): Reference field of R14
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(109.7000 mm, 119.0800 mm): Reference field of R19
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(145.7500 mm, 79.6500 mm): Reference field of R18
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(103.8500 mm, 120.5000 mm): Reference field of COUT1
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(153.4200 mm, 106.1375 mm): Reference field of C16
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(176.9500 mm, 75.1500 mm): Reference field of R37
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(164.0000 mm, 98.3500 mm): Reference field of R46
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(145.8500 mm, 78.9000 mm): Reference field of R24
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(150.8000 mm, 113.0500 mm): Reference field of SW5
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(103.6875 mm, 119.8000 mm): Reference field of D4
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(140.8200 mm, 69.2500 mm): Reference field of C12
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(145.7500 mm, 74.3500 mm): Reference field of R17
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(165.7500 mm, 111.3000 mm): Reference field of R45
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(97.3800 mm, 92.7500 mm): Reference field of J21
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(150.2500 mm, 123.5500 mm): Reference field of R13
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(155.5500 mm, 106.1625 mm): Reference field of U11
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(147.7500 mm, 93.3500 mm): Reference field of R8
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(164.0000 mm, 99.4000 mm): Reference field of R48
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(97.9000 mm, 93.7400 mm): Segment of CIN2 on F.Silkscreen
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(98.5250 mm, 93.1150 mm): Segment of CIN2 on F.Silkscreen
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(147.7500 mm, 91.1000 mm): Reference field of R7
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(154.6500 mm, 123.5500 mm): Reference field of R15
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(152.4750 mm, 93.8500 mm): Reference field of D9
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(167.4000 mm, 106.0800 mm): Reference field of C18
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(132.1800 mm, 76.2375 mm): Reference field of U7
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(164.0000 mm, 93.8500 mm): Reference field of R3
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(146.4000 mm, 89.4000 mm): Reference field of R2
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(147.7500 mm, 95.6000 mm): Reference field of R9
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(133.0000 mm, 75.4250 mm): Reference field of R4
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(153.4500 mm, 111.3000 mm): Reference field of R40
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(155.8500 mm, 111.1000 mm): Reference field of R41
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(174.2500 mm, 74.6500 mm): Reference field of R33
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(144.5500 mm, 80.6200 mm): Reference field of R16
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(163.3500 mm, 111.3000 mm): Reference field of R44
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(158.4500 mm, 111.3000 mm): Reference field of R42
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(144.4000 mm, 75.0000 mm): Reference field of U6
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(160.9500 mm, 111.3000 mm): Reference field of R43
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(152.4625 mm, 94.9300 mm): Reference field of C19
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(176.7500 mm, 76.2000 mm): Reference field of J13
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(129.7600 mm, 74.2050 mm): Reference field of J11
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(159.0700 mm, 106.0250 mm): Reference field of C17
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(147.7500 mm, 97.8500 mm): Reference field of R10
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(163.2000 mm, 106.2625 mm): Reference field of U12
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(150.9500 mm, 111.3000 mm): Reference field of R39
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(148.5500 mm, 111.3000 mm): Reference field of R38
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(122.3700 mm, 76.1000 mm): Reference field of CBUS1
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(147.9000 mm, 123.5500 mm): Reference field of R12
+[silk_overlap]: Silkscreen clearance (board setup constraints silk clearance 0.1524 mm; actual 0.0000 mm)
+    Rule: board setup constraints silk; warning
+    @(129.9400 mm, 102.2900 mm): Rectangle of J16 on F.Silkscreen
+    @(137.5000 mm, 108.2000 mm): Reference field of J17
+[silk_overlap]: Silkscreen clearance (board setup constraints silk clearance 0.1524 mm; actual 0.0000 mm)
+    Rule: board setup constraints silk; warning
+    @(128.2500 mm, 114.5500 mm): Segment of J26 on F.Silkscreen
+    @(128.0000 mm, 112.0000 mm): Reference field of J26
+[silk_overlap]: Silkscreen clearance (board setup constraints silk clearance 0.1524 mm; actual 0.0000 mm)
+    Rule: board setup constraints silk; warning
+    @(137.5000 mm, 101.2000 mm): Reference field of J16
+    @(129.9400 mm, 95.2900 mm): Rectangle of J4 on F.Silkscreen
+[silk_overlap]: Silkscreen clearance (board setup constraints silk clearance 0.1524 mm; actual 0.0000 mm)
+    Rule: board setup constraints silk; warning
+    @(137.5000 mm, 115.2000 mm): Reference field of J18
+    @(129.9400 mm, 109.2900 mm): Rectangle of J17 on F.Silkscreen
+[silk_overlap]: Silkscreen clearance (board setup constraints silk clearance 0.1524 mm; actual 0.0000 mm)
+    Rule: board setup constraints silk; warning
+    @(132.5200 mm, 122.6200 mm): Reference field of JP3
+    @(129.9400 mm, 116.2900 mm): Rectangle of J18 on F.Silkscreen
+[silk_overlap]: Silkscreen clearance (board setup constraints silk clearance 0.1524 mm; actual 0.0000 mm)
+    Rule: board setup constraints silk; warning
+    @(152.5000 mm, 123.5500 mm): Reference field of R14
+    @(152.6350 mm, 123.7771 mm): Segment of R13 on F.Silkscreen
+[silk_overlap]: Silkscreen clearance (board setup constraints silk clearance 0.1524 mm; actual 0.0000 mm)
+    Rule: board setup constraints silk; warning
+    @(154.6500 mm, 123.5500 mm): Reference field of R15
+    @(154.8850 mm, 123.7771 mm): Segment of R14 on F.Silkscreen
+[silk_overlap]: Silkscreen clearance (board setup constraints silk clearance 0.1524 mm; actual 0.0000 mm)
+    Rule: board setup constraints silk; warning
+    @(146.4000 mm, 89.4000 mm): Reference field of R2
+    @(146.0150 mm, 89.2012 mm): Segment of C6 on F.Silkscreen
+[silk_overlap]: Silkscreen clearance (board setup constraints silk clearance 0.1524 mm; actual 0.0000 mm)
+    Rule: board setup constraints silk; warning
+    @(129.1200 mm, 85.6400 mm): Segment of J14 on F.Silkscreen
+    @(129.1500 mm, 85.2000 mm): Reference field of L1
+[silk_overlap]: Silkscreen clearance (board setup constraints silk clearance 0.1524 mm; actual 0.1007 mm)
+    Rule: board setup constraints silk; warning
+    @(132.0850 mm, 75.1979 mm): Segment of R4 on F.Silkscreen
+    @(132.1800 mm, 76.2375 mm): Reference field of U7
+[silk_overlap]: Silkscreen clearance (board setup constraints silk clearance 0.1524 mm; actual 0.0078 mm)
+    Rule: board setup constraints silk; warning
+    @(129.7600 mm, 74.2050 mm): Reference field of J11
+    @(129.7600 mm, 74.6875 mm): Polygon of U7 on F.Silkscreen
+[silk_overlap]: Silkscreen clearance (board setup constraints silk clearance 0.1524 mm; actual 0.0000 mm)
+    Rule: board setup constraints silk; warning
+    @(142.8800 mm, 89.3200 mm): Segment of JP6 on F.Silkscreen
+    @(140.2300 mm, 89.2800 mm): Reference field of JP5
+[silk_overlap]: Silkscreen clearance (board setup constraints silk clearance 0.1524 mm; actual 0.1010 mm)
+    Rule: board setup constraints silk; warning
+    @(133.0000 mm, 75.4250 mm): Reference field of R4
+    @(132.1800 mm, 76.2375 mm): Reference field of U7
+[silk_overlap]: Silkscreen clearance (board setup constraints silk clearance 0.1524 mm; actual 0.0000 mm)
+    Rule: board setup constraints silk; warning
+    @(133.0000 mm, 75.4250 mm): Reference field of R4
+    @(132.6150 mm, 75.1729 mm): Segment of R5 on F.Silkscreen
+[silk_overlap]: Silkscreen clearance (board setup constraints silk clearance 0.1524 mm; actual 0.0993 mm)
+    Rule: board setup constraints silk; warning
+    @(150.2500 mm, 123.5500 mm): Reference field of R13
+    @(150.2850 mm, 123.7771 mm): Segment of R12 on F.Silkscreen
+[silk_overlap]: Silkscreen clearance (board setup constraints silk clearance 0.1524 mm; actual 0.0493 mm)
+    Rule: board setup constraints silk; warning
+    @(147.9000 mm, 123.5500 mm): Reference field of R12
+    @(147.9850 mm, 123.7771 mm): Segment of R11 on F.Silkscreen
+[silk_overlap]: Silkscreen clearance (board setup constraints silk clearance 0.1524 mm; actual 0.1380 mm)
+    Rule: board setup constraints silk; warning
+    @(172.5500 mm, 106.2500 mm): Segment of SW8 on F.Silkscreen
+    @(167.4000 mm, 106.0800 mm): Reference field of C18
+[silk_overlap]: Silkscreen clearance (board setup constraints silk clearance 0.1524 mm; actual 0.0000 mm)
+    Rule: board setup constraints silk; warning
+    @(168.0500 mm, 112.7500 mm): Segment of SW8 on F.Silkscreen
+    @(170.3000 mm, 113.0500 mm): Reference field of SW7
+[silk_overlap]: Silkscreen clearance (board setup constraints silk clearance 0.1524 mm; actual 0.0057 mm)
+    Rule: board setup constraints silk; warning
+    @(178.1000 mm, 97.2500 mm): Reference field of J7
+    @(173.1900 mm, 102.3100 mm): Rectangle of J6 on F.Silkscreen
+[silk_overlap]: Silkscreen clearance (board setup constraints silk clearance 0.1524 mm; actual 0.0000 mm)
+    Rule: board setup constraints silk; warning
+    @(172.1000 mm, 97.2500 mm): Reference field of J6
+    @(167.1900 mm, 102.3100 mm): Rectangle of J5 on F.Silkscreen
+[silk_overlap]: Silkscreen clearance (board setup constraints silk clearance 0.1524 mm; actual 0.0000 mm)
+    Rule: board setup constraints silk; warning
+    @(166.3100 mm, 91.3500 mm): Segment of SW3 on F.Silkscreen
+    @(164.0000 mm, 91.6000 mm): Reference field of R34
+[silk_overlap]: Silkscreen clearance (board setup constraints silk clearance 0.1524 mm; actual 0.0000 mm)
+    Rule: board setup constraints silk; warning
+    @(164.0000 mm, 99.4000 mm): Reference field of R48
+    @(163.7729 mm, 99.2650 mm): Segment of R46 on F.Silkscreen
+[silk_overlap]: Silkscreen clearance (board setup constraints silk clearance 0.1524 mm; actual 0.0000 mm)
+    Rule: board setup constraints silk; warning
+    @(164.2271 mm, 98.4850 mm): Segment of R48 on F.Silkscreen
+    @(164.0000 mm, 98.3500 mm): Reference field of R46
+[silk_overlap]: Silkscreen clearance (board setup constraints silk clearance 0.1524 mm; actual 0.0000 mm)
+    Rule: board setup constraints silk; warning
+    @(158.5300 mm, 100.7500 mm): Reference field of D8
+    @(158.5150 mm, 98.2775 mm): Segment of D5 on F.Silkscreen
+[silk_overlap]: Silkscreen clearance (board setup constraints silk clearance 0.1524 mm; actual 0.0000 mm)
+    Rule: board setup constraints silk; warning
+    @(164.0000 mm, 93.8500 mm): Reference field of R3
+    @(163.7729 mm, 93.9850 mm): Segment of R34 on F.Silkscreen
+[silk_overlap]: Silkscreen clearance (board setup constraints silk clearance 0.1524 mm; actual 0.0000 mm)
+    Rule: board setup constraints silk; warning
+    @(163.3650 mm, 111.0729 mm): Segment of R45 on F.Silkscreen
+    @(163.3500 mm, 111.3000 mm): Reference field of R44
+[silk_overlap]: Silkscreen clearance (board setup constraints silk clearance 0.1524 mm; actual 0.0130 mm)
+    Rule: board setup constraints silk; warning
+    @(146.7500 mm, 69.2500 mm): Reference field of C5
+    @(147.4850 mm, 68.9512 mm): Segment of C5 on F.Silkscreen
+[silk_overlap]: Silkscreen clearance (board setup constraints silk clearance 0.1524 mm; actual 0.0814 mm)
+    Rule: board setup constraints silk; warning
+    @(145.7500 mm, 79.6500 mm): Reference field of R18
+    @(145.8500 mm, 78.9000 mm): Reference field of R24
+[silk_overlap]: Silkscreen clearance (board setup constraints silk clearance 0.1524 mm; actual 0.1223 mm)
+    Rule: board setup constraints silk; warning
+    @(145.6229 mm, 79.8150 mm): Segment of R24 on F.Silkscreen
+    @(145.7500 mm, 79.6500 mm): Reference field of R18
+[silk_overlap]: Silkscreen clearance (board setup constraints silk clearance 0.1524 mm; actual 0.0479 mm)
+    Rule: board setup constraints silk; warning
+    @(145.7500 mm, 79.6500 mm): Reference field of R18
+    @(144.5500 mm, 80.6200 mm): Reference field of R16
+[silk_overlap]: Silkscreen clearance (board setup constraints silk clearance 0.1524 mm; actual 0.0522 mm)
+    Rule: board setup constraints silk; warning
+    @(145.9771 mm, 78.7350 mm): Segment of R18 on F.Silkscreen
+    @(145.8500 mm, 78.9000 mm): Reference field of R24
+[silk_overlap]: Silkscreen clearance (board setup constraints silk clearance 0.1524 mm; actual 0.1436 mm)
+    Rule: board setup constraints silk; warning
+    @(144.4000 mm, 75.0000 mm): Reference field of U6
+    @(145.7500 mm, 74.3500 mm): Reference field of R17
+[silk_overlap]: Silkscreen clearance (board setup constraints silk clearance 0.1524 mm; actual 0.0000 mm)
+    Rule: board setup constraints silk; warning
+    @(146.4000 mm, 73.0000 mm): Reference field of R21
+    @(145.7500 mm, 74.3500 mm): Reference field of R17
+[silk_overlap]: Silkscreen clearance (board setup constraints silk clearance 0.1524 mm; actual 0.0000 mm)
+    Rule: board setup constraints silk; warning
+    @(176.2500 mm, 83.2000 mm): Reference field of J12
+    @(168.6900 mm, 77.0400 mm): Rectangle of J13 on F.Silkscreen
+[silk_overlap]: Silkscreen clearance (board setup constraints silk clearance 0.1524 mm; actual 0.1238 mm)
+    Rule: board setup constraints silk; warning
+    @(144.0150 mm, 68.9512 mm): Segment of C4 on F.Silkscreen
+    @(144.7500 mm, 69.2125 mm): Reference field of C4
+[silk_overlap]: Silkscreen clearance (board setup constraints silk clearance 0.1524 mm; actual 0.0000 mm)
+    Rule: board setup constraints silk; warning
+    @(140.9850 mm, 69.4738 mm): Segment of C11 on F.Silkscreen
+    @(140.8200 mm, 69.2500 mm): Reference field of C12
+[silk_overlap]: Silkscreen clearance (board setup constraints silk clearance 0.1524 mm; actual 0.0476 mm)
+    Rule: board setup constraints silk; warning
+    @(144.7500 mm, 69.2125 mm): Reference field of C4
+    @(145.4850 mm, 68.9512 mm): Segment of C4 on F.Silkscreen
+[silk_overlap]: Silkscreen clearance (board setup constraints silk clearance 0.1524 mm; actual 0.1244 mm)
+    Rule: board setup constraints silk; warning
+    @(146.0150 mm, 68.9512 mm): Segment of C5 on F.Silkscreen
+    @(146.7500 mm, 69.2500 mm): Reference field of C5
+[silk_overlap]: Silkscreen clearance (board setup constraints silk clearance 0.1524 mm; actual 0.0943 mm)
+    Rule: board setup constraints silk; warning
+    @(132.8100 mm, 70.4550 mm): Segment of J11 on F.Silkscreen
+    @(133.3700 mm, 69.7125 mm): Reference field of F2
+[silk_overlap]: Silkscreen clearance (board setup constraints silk clearance 0.1524 mm; actual 0.1328 mm)
+    Rule: board setup constraints silk; warning
+    @(144.0150 mm, 72.7729 mm): Segment of R21 on F.Silkscreen
+    @(143.4700 mm, 72.4000 mm): Polygon of U6 on F.Silkscreen
+[silk_overlap]: Silkscreen clearance (board setup constraints silk clearance 0.1524 mm; actual 0.0886 mm)
+    Rule: board setup constraints silk; warning
+    @(142.8800 mm, 89.4300 mm): Segment of JP6 on F.Silkscreen
+    @(140.2300 mm, 89.2800 mm): Reference field of JP5
+[silk_overlap]: Silkscreen clearance (board setup constraints silk clearance 0.1524 mm; actual 0.1507 mm)
+    Rule: board setup constraints silk; warning
+    @(140.2300 mm, 89.4300 mm): Segment of JP6 on F.Silkscreen
+    @(140.2300 mm, 89.2800 mm): Reference field of JP5
+[silk_overlap]: Silkscreen clearance (board setup constraints silk clearance 0.1524 mm; actual 0.1480 mm)
+    Rule: board setup constraints silk; warning
+    @(147.7500 mm, 93.3500 mm): Reference field of R8
+    @(147.5229 mm, 93.4850 mm): Segment of R7 on F.Silkscreen
+[silk_overlap]: Silkscreen clearance (board setup constraints silk clearance 0.1524 mm; actual 0.1364 mm)
+    Rule: board setup constraints silk; warning
+    @(154.7500 mm, 92.2500 mm): Segment of D6 on F.Silkscreen
+    @(154.2500 mm, 93.4000 mm): Footprint text of D6 (1)
+[silk_overlap]: Silkscreen clearance (board setup constraints silk clearance 0.1524 mm; actual 0.1170 mm)
+    Rule: board setup constraints silk; warning
+    @(176.9500 mm, 75.1500 mm): Reference field of R37
+    @(176.7500 mm, 76.2000 mm): Reference field of J13
+[silk_overlap]: Silkscreen clearance (board setup constraints silk clearance 0.1524 mm; actual 0.0307 mm)
+    Rule: board setup constraints silk; warning
+    @(177.3850 mm, 74.4129 mm): Segment of R35 on F.Silkscreen
+    @(176.9500 mm, 75.1500 mm): Reference field of R37
+[silk_overlap]: Silkscreen clearance (board setup constraints silk clearance 0.1524 mm; actual 0.0000 mm)
+    Rule: board setup constraints silk; warning
+    @(173.9650 mm, 74.4229 mm): Segment of R37 on F.Silkscreen
+    @(174.2500 mm, 74.6500 mm): Reference field of R33
+[silk_overlap]: Silkscreen clearance (board setup constraints silk clearance 0.1524 mm; actual 0.1186 mm)
+    Rule: board setup constraints silk; warning
+    @(97.3800 mm, 92.7500 mm): Reference field of J21
+    @(97.9000 mm, 93.7400 mm): Segment of CIN2 on F.Silkscreen
+[silk_overlap]: Silkscreen clearance (board setup constraints silk clearance 0.1524 mm; actual 0.0343 mm)
+    Rule: board setup constraints silk; warning
+    @(94.1500 mm, 98.5000 mm): Reference field of U4
+    @(93.8500 mm, 94.7400 mm): Segment of D1 on F.Silkscreen
+[silk_overlap]: Silkscreen clearance (board setup constraints silk clearance 0.1524 mm; actual 0.0295 mm)
+    Rule: board setup constraints silk; warning
+    @(97.3800 mm, 92.7500 mm): Reference field of J21
+    @(97.2650 mm, 93.0113 mm): Segment of C2 on F.Silkscreen
+[silk_overlap]: Silkscreen clearance (board setup constraints silk clearance 0.1524 mm; actual 0.0843 mm)
+    Rule: board setup constraints silk; warning
+    @(96.3200 mm, 92.7500 mm): Reference field of C2
+    @(96.3800 mm, 91.3700 mm): Segment of J21 on F.Silkscreen
+[silk_overlap]: Silkscreen clearance (board setup constraints silk clearance 0.1524 mm; actual 0.1142 mm)
+    Rule: board setup constraints silk; warning
+    @(98.7350 mm, 93.0113 mm): Segment of C2 on F.Silkscreen
+    @(98.5250 mm, 93.1150 mm): Segment of CIN2 on F.Silkscreen
+[silk_overlap]: Silkscreen clearance (board setup constraints silk clearance 0.1524 mm; actual 0.0057 mm)
+    Rule: board setup constraints silk; warning
+    @(109.7000 mm, 119.0800 mm): Reference field of R19
+    @(110.4271 mm, 119.0900 mm): Segment of R20 on F.Silkscreen
+[silk_overlap]: Silkscreen clearance (board setup constraints silk clearance 0.1524 mm; actual 0.0890 mm)
+    Rule: board setup constraints silk; warning
+    @(108.7300 mm, 122.6200 mm): Reference field of JP4
+    @(109.7000 mm, 121.8300 mm): Reference field of R20
+[silk_overlap]: Silkscreen clearance (board setup constraints silk clearance 0.1524 mm; actual 0.0886 mm)
+    Rule: board setup constraints silk; warning
+    @(103.8500 mm, 120.5000 mm): Reference field of COUT1
+    @(103.7650 mm, 121.2387 mm): Segment of C13 on F.Silkscreen
+[silk_overlap]: Silkscreen clearance (board setup constraints silk clearance 0.1524 mm; actual 0.1020 mm)
+    Rule: board setup constraints silk; warning
+    @(103.6875 mm, 119.8000 mm): Reference field of D4
+    @(103.8500 mm, 120.5000 mm): Reference field of COUT1
+[silk_overlap]: Silkscreen clearance (board setup constraints silk clearance 0.1524 mm; actual 0.0961 mm)
+    Rule: board setup constraints silk; warning
+    @(103.6875 mm, 119.8000 mm): Reference field of D4
+    @(104.2400 mm, 119.3100 mm): Segment of D4 on F.Silkscreen
+[silk_overlap]: Silkscreen clearance (board setup constraints silk clearance 0.1524 mm; actual 0.0961 mm)
+    Rule: board setup constraints silk; warning
+    @(103.6875 mm, 119.8000 mm): Reference field of D4
+    @(105.7600 mm, 119.3100 mm): Segment of D4 on F.Silkscreen
+[silk_overlap]: Silkscreen clearance (board setup constraints silk clearance 0.1524 mm; actual 0.0000 mm)
+    Rule: board setup constraints silk; warning
+    @(103.8500 mm, 120.5000 mm): Reference field of COUT1
+    @(104.2400 mm, 119.3100 mm): Segment of D4 on F.Silkscreen
+[silk_overlap]: Silkscreen clearance (board setup constraints silk clearance 0.1524 mm; actual 0.0383 mm)
+    Rule: board setup constraints silk; warning
+    @(103.8500 mm, 120.5000 mm): Reference field of COUT1
+    @(105.7600 mm, 119.3100 mm): Segment of D4 on F.Silkscreen
+[silk_overlap]: Silkscreen clearance (board setup constraints silk clearance 0.1524 mm; actual 0.0520 mm)
+    Rule: board setup constraints silk; warning
+    @(103.6875 mm, 119.8000 mm): Reference field of D4
+    @(102.9100 mm, 118.1544 mm): Segment of COUT1 on F.Silkscreen
+[silk_overlap]: Silkscreen clearance (board setup constraints silk clearance 0.1524 mm; actual 0.0888 mm)
+    Rule: board setup constraints silk; warning
+    @(96.6000 mm, 84.6000 mm): Reference field of J10
+    @(95.5000 mm, 75.7950 mm): Segment of J10 on F.Silkscreen
+[silk_overlap]: Silkscreen clearance (board setup constraints silk clearance 0.1524 mm; actual 0.0000 mm)
+    Rule: board setup constraints silk; warning
+    @(101.7900 mm, 115.3100 mm): Rectangle of J19 on F.Silkscreen
+    @(107.9500 mm, 109.0000 mm): Reference field of J24
+[silk_overlap]: Silkscreen clearance (board setup constraints silk clearance 0.1524 mm; actual 0.0000 mm)
+    Rule: board setup constraints silk; warning
+    @(120.6700 mm, 115.4300 mm): Reference field of J20
+    @(116.2900 mm, 115.3100 mm): Rectangle of J25 on F.Silkscreen
+[silk_overlap]: Silkscreen clearance (board setup constraints silk clearance 0.1524 mm; actual 0.0000 mm)
+    Rule: board setup constraints silk; warning
+    @(115.2000 mm, 109.0000 mm): Reference field of J25
+    @(109.0400 mm, 115.3100 mm): Rectangle of J24 on F.Silkscreen
+[silk_overlap]: Silkscreen clearance (board setup constraints silk clearance 0.1524 mm; actual 0.0000 mm)
+    Rule: board setup constraints silk; warning
+    @(153.7600 mm, 105.2275 mm): Segment of U10 on F.Silkscreen
+    @(153.4200 mm, 106.1375 mm): Reference field of C16
+[silk_overlap]: Silkscreen clearance (board setup constraints silk clearance 0.1524 mm; actual 0.0385 mm)
+    Rule: board setup constraints silk; warning
+    @(152.4625 mm, 94.9300 mm): Reference field of C19
+    @(153.4750 mm, 94.5400 mm): Segment of D9 on F.Silkscreen
+[silk_overlap]: Silkscreen clearance (board setup constraints silk clearance 0.1524 mm; actual 0.0736 mm)
+    Rule: board setup constraints silk; warning
+    @(152.4750 mm, 93.8500 mm): Reference field of D9
+    @(152.7238 mm, 93.9850 mm): Segment of C19 on F.Silkscreen
+[silk_overlap]: Silkscreen clearance (board setup constraints silk clearance 0.1524 mm; actual 0.0000 mm)
+    Rule: board setup constraints silk; warning
+    @(147.7500 mm, 97.8500 mm): Reference field of R10
+    @(147.5229 mm, 97.9850 mm): Segment of R9 on F.Silkscreen
+[silk_overlap]: Silkscreen clearance (board setup constraints silk clearance 0.1524 mm; actual 0.0759 mm)
+    Rule: board setup constraints silk; warning
+    @(149.8100 mm, 107.0475 mm): Segment of U9 on F.Silkscreen
+    @(149.8500 mm, 106.1375 mm): Reference field of U10
+[silk_overlap]: Silkscreen clearance (board setup constraints silk clearance 0.1524 mm; actual 0.0759 mm)
+    Rule: board setup constraints silk; warning
+    @(149.8100 mm, 105.2275 mm): Segment of U9 on F.Silkscreen
+    @(149.8500 mm, 106.1375 mm): Reference field of U10
+[silk_overlap]: Silkscreen clearance (board setup constraints silk clearance 0.1524 mm; actual 0.1457 mm)
+    Rule: board setup constraints silk; warning
+    @(149.7600 mm, 105.2275 mm): Segment of U9 on F.Silkscreen
+    @(149.8500 mm, 106.1375 mm): Reference field of U10
+[silk_overlap]: Silkscreen clearance (board setup constraints silk clearance 0.1524 mm; actual 0.0143 mm)
+    Rule: board setup constraints silk; warning
+    @(153.8100 mm, 105.2275 mm): Segment of U10 on F.Silkscreen
+    @(153.4200 mm, 106.1375 mm): Reference field of C16
+[silk_overlap]: Silkscreen clearance (board setup constraints silk clearance 0.1524 mm; actual 0.1184 mm)
+    Rule: board setup constraints silk; warning
+    @(153.4200 mm, 106.1375 mm): Reference field of C16
+    @(153.8100 mm, 107.0475 mm): Segment of U10 on F.Silkscreen
+[silk_overlap]: Silkscreen clearance (board setup constraints silk clearance 0.1524 mm; actual 0.0000 mm)
+    Rule: board setup constraints silk; warning
+    @(155.8350 mm, 106.3988 mm): Segment of C16 on F.Silkscreen
+    @(155.5500 mm, 106.1625 mm): Reference field of U11
+[silk_overlap]: Silkscreen clearance (board setup constraints silk clearance 0.1524 mm; actual 0.0000 mm)
+    Rule: board setup constraints silk; warning
+    @(153.5650 mm, 111.0729 mm): Segment of R41 on F.Silkscreen
+    @(153.4500 mm, 111.3000 mm): Reference field of R40
+[silk_overlap]: Silkscreen clearance (board setup constraints silk clearance 0.1524 mm; actual 0.0000 mm)
+    Rule: board setup constraints silk; warning
+    @(151.0650 mm, 111.0729 mm): Segment of R40 on F.Silkscreen
+    @(150.9500 mm, 111.3000 mm): Reference field of R39
+[silk_overlap]: Silkscreen clearance (board setup constraints silk clearance 0.1524 mm; actual 0.0000 mm)
+    Rule: board setup constraints silk; warning
+    @(148.5500 mm, 111.3000 mm): Reference field of R38
+    @(148.6650 mm, 111.0729 mm): Segment of R39 on F.Silkscreen
+[silk_overlap]: Silkscreen clearance (board setup constraints silk clearance 0.1524 mm; actual 0.0000 mm)
+    Rule: board setup constraints silk; warning
+    @(160.9650 mm, 111.0729 mm): Segment of R44 on F.Silkscreen
+    @(160.9500 mm, 111.3000 mm): Reference field of R43
+[silk_overlap]: Silkscreen clearance (board setup constraints silk clearance 0.1524 mm; actual 0.0000 mm)
+    Rule: board setup constraints silk; warning
+    @(156.0650 mm, 111.0729 mm): Segment of R42 on F.Silkscreen
+    @(155.8500 mm, 111.1000 mm): Reference field of R41
+[silk_overlap]: Silkscreen clearance (board setup constraints silk clearance 0.1524 mm; actual 0.0000 mm)
+    Rule: board setup constraints silk; warning
+    @(158.4500 mm, 111.3000 mm): Reference field of R42
+    @(158.5650 mm, 111.0729 mm): Segment of R43 on F.Silkscreen
+[silk_overlap]: Silkscreen clearance (board setup constraints silk clearance 0.1524 mm; actual 0.0987 mm)
+    Rule: board setup constraints silk; warning
+    @(159.0700 mm, 106.0250 mm): Reference field of C17
+    @(159.5100 mm, 107.0725 mm): Segment of U11 on F.Silkscreen
+[silk_overlap]: Silkscreen clearance (board setup constraints silk clearance 0.1524 mm; actual 0.0643 mm)
+    Rule: board setup constraints silk; warning
+    @(159.5100 mm, 105.2525 mm): Segment of U11 on F.Silkscreen
+    @(159.0700 mm, 106.0250 mm): Reference field of C17
+[silk_overlap]: Silkscreen clearance (board setup constraints silk clearance 0.1524 mm; actual 0.0035 mm)
+    Rule: board setup constraints silk; warning
+    @(159.4600 mm, 105.2525 mm): Segment of U11 on F.Silkscreen
+    @(159.0700 mm, 106.0250 mm): Reference field of C17
+[silk_overlap]: Silkscreen clearance (board setup constraints silk clearance 0.1524 mm; actual 0.0736 mm)
+    Rule: board setup constraints silk; warning
+    @(147.7500 mm, 95.6000 mm): Reference field of R9
+    @(147.5229 mm, 95.7350 mm): Segment of R8 on F.Silkscreen
+
+** Found 0 unconnected pads **
+
+** Found 0 Footprint errors **
+
+** Ignored checks **
+    - Footprint has no courtyard defined
+    - Track endpoint not centered on via
+    - Tuning profile track geometries
+    - Footprint doesn't match symbol's footprint filters
+    - Footprint component type doesn't match footprint pads
+
+** End of Report **

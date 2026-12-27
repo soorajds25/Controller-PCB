@@ -14,3 +14,11 @@
     (condition "A.Type == 'Via' && B.Type == 'Via'")
     (constraint clearance (min 0.305mm))
 )
+
+(rule "No Silkscreen Over SMD/THT Pads"
+    (constraint silk_clearance (min 0mm))
+    (condition "A.Layer == 'F.Silkscreen' && B.Type == 'Pad'"))
+
+(rule "No Back Silkscreen Over Pads"
+    (constraint silk_clearance (min 0mm))
+    (condition "A.Layer == 'B.Silkscreen' && B.Type == 'Pad'"))

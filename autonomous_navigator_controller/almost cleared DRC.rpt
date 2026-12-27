@@ -1,0 +1,108 @@
+** Drc report for autonomous_navigator_controller.kicad_pcb **
+** Created on 2026-12-28T00:18:29 **
+** Report includes: Errors, Warnings **
+
+** Found 23 DRC violations **
+[hole_clearance]: Hole clearance violation (board setup constraints hole clearance 0.2540 mm; actual 0.1944 mm)
+    Rule: board setup constraints hole; error
+    @(131.4300 mm, 72.3300 mm): Pad B12 [GND] of J11 on F.Cu
+    @(131.1200 mm, 71.2100 mm): NPTH pad of J11
+[hole_clearance]: Hole clearance violation (board setup constraints hole clearance 0.2540 mm; actual 0.1944 mm)
+    Rule: board setup constraints hole; error
+    @(131.4300 mm, 72.3300 mm): Pad A1 [GND] of J11 on F.Cu
+    @(131.1200 mm, 71.2100 mm): NPTH pad of J11
+[hole_clearance]: Hole clearance violation (board setup constraints hole clearance 0.2540 mm; actual 0.1944 mm)
+    Rule: board setup constraints hole; error
+    @(125.0300 mm, 72.3300 mm): Pad A12 [GND] of J11 on F.Cu
+    @(125.3400 mm, 71.2100 mm): NPTH pad of J11
+[hole_clearance]: Hole clearance violation (board setup constraints hole clearance 0.2540 mm; actual 0.1944 mm)
+    Rule: board setup constraints hole; error
+    @(125.0300 mm, 72.3300 mm): Pad B1 [GND] of J11 on F.Cu
+    @(125.3400 mm, 71.2100 mm): NPTH pad of J11
+[starved_thermal]: Thermal relief connection to zone incomplete (layer F.Cu; zone min spoke count 2; actual 1)
+    Local override; error
+    @(86.5000 mm, 128.2500 mm): Zone 'L2_GND' [GND] on F.Cu and B.Cu, priority 0
+    @(125.0300 mm, 72.3300 mm): Pad A12 [GND] of J11 on F.Cu
+[silk_edge_clearance]: Silkscreen clipped by board edge
+    Rule: board setup constraints silk; warning
+    @(91.5000 mm, 66.2500 mm): Segment on Edge.Cuts
+    @(148.4000 mm, 66.6150 mm): Polygon of U1 on F.Silkscreen
+[silk_edge_clearance]: Silkscreen clipped by board edge
+    Rule: board setup constraints silk; warning
+    @(91.5000 mm, 66.2500 mm): Segment on Edge.Cuts
+    @(123.6500 mm, 66.5250 mm): Segment of J11 on F.Silkscreen
+[silk_edge_clearance]: Silkscreen clipped by board edge
+    Rule: board setup constraints silk; warning
+    @(91.5000 mm, 66.2500 mm): Segment on Edge.Cuts
+    @(132.8100 mm, 64.8200 mm): Segment of J11 on F.Silkscreen
+[lib_footprint_mismatch]: Footprint 'CP_Elec_10x12.5' does not match copy in library 'Capacitor_SMD'
+    Local override; warning
+    @(104.7500 mm, 96.5000 mm): Footprint CIN2
+[lib_footprint_mismatch]: Footprint 'ESP32-S3-WROOM-1' does not match copy in library 'RF_Module'
+    Local override; warning
+    @(157.6000 mm, 72.6400 mm): Footprint U1
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(174.7250 mm, 76.9000 mm): Reference field of R37
+    @(168.6900 mm, 77.0400 mm): Rectangle of J13 on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(174.7250 mm, 76.9000 mm): Reference field of R37
+    @(172.0000 mm, 77.0500 mm): Rectangle of J13 on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(168.6900 mm, 77.0400 mm): Rectangle of J13 on F.Silkscreen
+    @(172.5750 mm, 76.9250 mm): Reference field of R33
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(172.0000 mm, 77.0500 mm): Rectangle of J13 on F.Silkscreen
+    @(172.5750 mm, 76.9250 mm): Reference field of R33
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(105.1000 mm, 115.6000 mm): Reference field of D4
+    @(101.7900 mm, 115.3100 mm): Rectangle of J19 on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(109.7000 mm, 115.8000 mm): Reference field of R19
+    @(108.7500 mm, 114.3500 mm): Segment of J24 on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(109.7000 mm, 115.8000 mm): Reference field of R19
+    @(108.7500 mm, 115.6000 mm): Segment of J24 on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(109.7000 mm, 115.8000 mm): Reference field of R19
+    @(109.0400 mm, 115.3100 mm): Rectangle of J24 on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(166.6750 mm, 97.7750 mm): Reference field of R48
+    @(167.1900 mm, 102.3100 mm): Rectangle of J5 on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(159.2750 mm, 113.6500 mm): Reference field of R43
+    @(162.8000 mm, 114.0500 mm): Segment of SW6 on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(145.0500 mm, 97.5500 mm): Segment of J4 on F.Silkscreen
+    @(145.2500 mm, 97.2500 mm): Reference field of R9
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(129.9400 mm, 95.2900 mm): Rectangle of J4 on F.Silkscreen
+    @(145.2500 mm, 97.2500 mm): Reference field of R9
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(161.7000 mm, 113.6500 mm): Reference field of R44
+    @(162.8000 mm, 114.0500 mm): Segment of SW6 on F.Silkscreen
+
+** Found 0 unconnected pads **
+
+** Found 0 Footprint errors **
+
+** Ignored checks **
+    - Footprint has no courtyard defined
+    - Track endpoint not centered on via
+    - Tuning profile track geometries
+    - Footprint doesn't match symbol's footprint filters
+    - Footprint component type doesn't match footprint pads
+
+** End of Report **
