@@ -56,4 +56,9 @@ Only some issues are fixed, rest will fix on the way. CAN connector is fine in i
 Routed almost every connection, now only the ground plane and testpoints are remaining
 
 ## Update 11
-Routing complete, only need to edit silkscreens.
+Routing complete, only need to edit silkscreens, removed TPS2121 i am not keeping it for experimental purposes anymore :)
+
+## Update 12
+- PCB finished, silkscreen all cleaned
+- Some footprints i modified only the graphics to accomodate for the silkscreen text
+- Do check and verify the correctness of the silkscreen texts
