@@ -31681,6 +31681,28 @@
 				)
 			)
 		)
+		(property "Purchase Link 1" "https://robu.in/product/srf0805p110t-prosemi-6v-1-1a-0805-resettable-rohs/"
+			(at 52.07 120.65 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Purchase Link 2" "https://robu.in/product/smd1206p250tf-ruilonshenzhen-ruilongyuan-elec-6v-100a-2-5a-5a-1206-resettable-rohs/"
+			(at 52.07 120.65 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "201c9349-2f1f-40cb-bad9-0812419fc0e5")
 		)

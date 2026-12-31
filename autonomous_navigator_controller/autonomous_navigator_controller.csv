@@ -1,0 +1,52 @@
+Reference,Qty,Value,Footprint,Datasheet,Purchase Link
+"C1,C2,C11",3,1u,Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder,,
+C4,1,22uF,Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder,,
+"C5,CBUS1",2,100nF,Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder,,
+C6,1,1uF,Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder,,
+"C8,C9",2,1000u,Capacitor_THT:C_Radial_D8.0mm_H7.0mm_P3.50mm,,https://robu.in/product/hy1c102m080160cd288-hyncdz-1000uf-16v-92m%25cf%2589100khz-%25c2%25b120-1-1a100khz-plugind8xl16mm-aluminum-electrolytic-capacitors-leaded-rohs/
+C10,1,100n,Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder,,
+"C12,C15,C16,C17,C18,C19",6,0.1u,Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder,,
+C13,1,10n,Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder,,
+"CIN1,CIN2",2,470u/35V,Capacitor_SMD:CP_Elec_10x12.5,,https://robu.in/product/vzh471m1vtr-1013-lelon-470uf-35v-%25c2%25b120-aluminum-electrolytic-capacitors-smd-rohs/
+COUT1,1,330uF/6.3V,Capacitor_SMD:CP_Elec_6.3x7.7,,https://robu.in/product/efvh6r3ada331m0677-follon-330uf-6-3v-%25c2%25b120-smdd6-3xl7-7mm-aluminum-electrolytic-capacitors-smd-rohs/
+COUT2,1,100uF/10V,Capacitor_SMD:CP_Elec_5x5.3,,https://robu.in/product/ve101m1atr-0505-lelon-100uf-10v-%25c2%25b120-smdd5xl5-3mm-aluminum-electrolytic-capacitors-smd-rohs/
+"D1,D2",2,SS32,Diode_SMD:D_SMA,https://www.vishay.com/docs/88751/ss32.pdf,https://robu.in/product/ss32-slkor-20v-independent-type-3a-550mv3a-smado-214ac-schottky-diodes-rohs/
+D3,1,1SMAF4742A,Diode_SMD:D_SMA,https://www.vishay.com/docs/85816/1n4728a.pdf,https://robu.in/product/1smaf4742a-slkor-12v-smaf-zener-diodes-rohs/
+D4,1,TVS DIODE,Package_TO_SOT_SMD:SOT-23,https://www.littelfuse.com/~/media/electronics/datasheets/tvs_diode_arrays/littelfuse_tvs_diode_array_sm712_datasheet.pdf.pdf,https://robu.in/product/pesd1can215-nexperia-pesd1can215-esd-protection-device-tvs-70-v-sot-23-3-pins-24-v-pesd1/?utm_source=chatgpt.com
+D5,1,RED LED,LED_SMD:LED_1210_3225Metric_Pad1.42x2.65mm_HandSolder,,
+D6,1,WS2812B,LED_SMD:LED_WS2812B_PLCC4_5.0x5.0mm_P3.2mm,https://cdn-shop.adafruit.com/datasheets/WS2812B.pdf,https://evelta.com/ws2812b-v5-5v-0-24w-digital-rgb-led-4-pin-smd5050/
+D8,1,BLUE LED,LED_SMD:LED_1210_3225Metric_Pad1.42x2.65mm_HandSolder,,
+D9,1,1N4148,Diode_SMD:D_0805_2012Metric_Pad1.15x1.40mm_HandSolder,https://assets.nexperia.com/documents/data-sheet/1N4148_1N4448.pdf,
+F1,1,Polyfuse,Capacitor_THT:C_Axial_L5.1mm_D3.1mm_P7.50mm_Horizontal,,https://robu.in/product/jk60-200-shenzhen-jinkaisheng-elec-pluginp5-1mm-resettable-rohs/
+F2,1,Fuse_Small,Fuse:Fuse_1206_3216Metric_Pad1.42x1.75mm_HandSolder,,https://robu.in/product/0466001-nr-littelfuse-0466001-nr-fuse-smd-1a-1206-fast-acting/
+"J4,J12,J13,J16,J17,J18",6,Conn_01x05,Connector_JST:JST_XH_B5B-XH-A_1x05_P2.50mm_Vertical,,
+"J5,J6,J7,J8",4,Conn_01x04,Connector_JST:JST_PH_B4B-PH-K_1x04_P2.00mm_Vertical,,
+J10,1,01x02_Pin,"TerminalBlock_Phoenix:TerminalBlock_Phoenix_MKDS-1,5-2-5.08_1x02_P5.08mm_Horizontal",,
+J11,1,USB_C_Receptacle_USB2.0_16P,Connector_USB:USB_C_Receptacle_G-Switch_GT-USB-7010ASV,https://www.usb.org/sites/default/files/documents/usb_type-c.zip,https://evelta.com/type-c16pin-usb-3-1-type-c-16p-female-connector/
+"J14,J15,J21,J22,J23",5,Conn_01x03_Pin,Connector_PinHeader_2.54mm:PinHeader_1x03_P2.54mm_Vertical,,
+"J19,J24,J25,J26",4,Conn_01x04,Connector_JST:JST_XH_B4B-XH-A_1x04_P2.50mm_Vertical,,
+J20,1,Conn_01x03_Pin,"TerminalBlock_Phoenix:TerminalBlock_Phoenix_MKDS-1,5-3-5.08_1x03_P5.08mm_Horizontal",,
+"JP3,JP4,JP5,JP6",4,Jumper_2_Open,Connector_PinHeader_2.54mm:PinHeader_2x01_P2.54mm_Vertical,,
+L1,1,68uh/3A,Inductor_SMD:L_Bourns_SRR1210A,,https://robu.in/product/srr1210-680m-bourns-power-inductor-smd-68-%c2%b5h-3-a-shielded-2-7-a/
+L2,1,33uh/3A,Inductor_SMD:L_Bourns_SRR1260,,https://robu.in/product/srr1260-330m-bourns-srr1260-330m-power-inductor-smd-33-%c2%b5h-3-a-shielded-2-8-a-srr1260-series/
+Q2,1,DMP4010SK3Q,Package_TO_SOT_SMD:TO-252-2,https://www.vishay.com/docs/65594/sud50p04-08.pdf,https://robu.in/product/dmp4010sk3q-13-diodes-incorporated-40v-50a-9-9m%cf%8910v9-8a-1-7w-2-5v-1-p-channel-to-252-mosfets-rohs/
+"R2,R7,R8,R9,R10,R12,R15,R16,R21,R33,R34,R35,R36,R37",14,10k,Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder,,
+R3,1,22,Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder,,
+"R4,R5",2,5.1k,Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder,,
+R6,1,100k,Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder,,
+R11,1,1k,Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder,,
+R13,1,2.2k,Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder,,
+"R14,R23,R24,R38,R39,R40,R41,R42,R43,R44,R45",11,4.7k,Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder,,
+"R17,R18",2,33R,Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder,,
+"R19,R20",2,60.4R,Resistor_SMD:R_1206_3216Metric_Pad1.30x1.75mm_HandSolder,,
+"R46,R48",2,330,Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder,,
+R47,1,100,Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder,,
+"SW2,SW3",2,SW_Push,Button_Switch_SMD:SW_SPST_CK_RS282G05A3,,
+"SW5,SW6,SW7,SW8",4,SW_Push,Button_Switch_THT:SW_PUSH_6mm_H5mm,,https://robu.in/product/6x6x5-tactile-push-button-switch/
+"TP1,TP2,TP3,TP4,TP5,TP6,TP7,TP8,TP9,TP10",10,TestPoint,TestPoint:TestPoint_Pad_D2.5mm,,
+U1,1,ESP32-S3-WROOM-1,RF_Module:ESP32-S3-WROOM-1,https://www.espressif.com/sites/default/files/documentation/esp32-s3-wroom-1_wroom-1u_datasheet_en.pdf,
+U3,1,XL1509-5.0,Package_SO:SOIC-8_3.9x4.9mm_P1.27mm,https://datasheet.lcsc.com/lcsc/1809050422_XLSEMI-XL1509-5-0E1_C61063.pdf,https://robu.in/product/xl1509-5-0-umw-step-down-type-fixed-5v-2a-4-5v40v-soic-8-dc-dc-converters-rohs/
+U4,1,XL1509-3.3,Package_SO:SOIC-8_3.9x4.9mm_P1.27mm,https://datasheet.lcsc.com/lcsc/1809050422_XLSEMI-XL1509-5-0E1_C61063.pdf,https://www.digikey.in/en/products/detail/umw/XL1509-3-3/24889432
+U6,1,SN65HVD230,Package_SO:SOIC-8_3.9x4.9mm_P1.27mm,http://www.ti.com/lit/ds/symlink/sn65hvd230.pdf,
+U7,1,USBLC6-2SC6,Package_TO_SOT_SMD:SOT-23-6,https://www.st.com/resource/en/datasheet/usblc6-2.pdf,https://robu.in/product/usblc6-2sc6-ms-msksemi-4-5a-15v-150w-6v-5v-sot-23-6-esd-and-surge-protection-tvs-esd-rohs/
+"U9,U10,U11,U12",4,SN74LVC2G17DBVR,Package_TO_SOT_SMD:SOT-23-6,https://www.ti.com/lit/ds/symlink/sn74lvc2g17.pdf,
